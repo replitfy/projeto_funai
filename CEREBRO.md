@@ -238,8 +238,8 @@ A proposta de 07/12 prevê margem de 30% no cronograma para liberação de acess
 
 ### Documentos empresariais solicitados
 
-- Currículos de **Gustavo Pires e Roberto Oliveira**.
-- Portfólio da empresa.
+- Currículos de **Gustavo Pires e Roberto Oliveira**: [versão final compartilhada no Google Docs](https://docs.google.com/document/d/19lfb4cKjKnAHkQSm69odKC4KYcukWokG_D8aMI-mDDY/edit?usp=sharing) — **enviados a Thais em 09/12/2026**.
+- Portfólio da empresa — **pendente de envio**.
 - **Gustavo Pires** foi indicado como responsável pela assinatura do contrato.
 
 ## 8. Valores e propostas: o que é atual e o que é histórico
@@ -370,7 +370,8 @@ A coleta oficial está em `normativos/`, com índice em [[normativos/INDICE]] e 
 
 - [ ] Elaborar plano de trabalho de **10 semanas**, com atividades, produtos, critérios de aceite, turnos, recursos e acessos necessários.
 - [ ] Preparar orçamento atualizado com as três viagens e responder quando a gestora financeira solicitar.
-- [ ] Enviar currículos de Gustavo e Roberto e portfólio da empresa a Thais, conforme solicitação.
+- [x] Enviar a Thais os currículos de Gustavo e Roberto — [versão final](https://docs.google.com/document/d/19lfb4cKjKnAHkQSm69odKC4KYcukWokG_D8aMI-mDDY/edit?usp=sharing) — concluído em 09/12/2026.
+- [ ] Enviar o portfólio da empresa a Thais, conforme solicitação.
 - [ ] Criar guia de homologação com checklists.
 - [ ] Preparar a estimativa de deslocamentos sem emitir passagens ou reservas antes da aprovação.
 
