@@ -7,14 +7,14 @@ Ligada a: [[CEREBRO]]
 **Escopo da coleta:** atos citados nominalmente, seus fundamentos diretamente relacionados e atualizações localizadas em fontes oficiais.
 
 > [!important] Regra de uso
-> Usar sempre a versão vigente no momento da elaboração ou entrega de cada artefato. Os arquivos locais facilitam a consulta, mas a conferência final deve ser feita na fonte oficial e, quando couber, na versão certificada do DOU. Este material organiza a pesquisa e não substitui revisão jurídica.
+> Usar sempre a versão vigente no momento da elaboração ou entrega de cada artefato. Os arquivos Markdown e PDF facilitam a consulta, mas a conferência final deve ser feita na fonte oficial e, quando couber, na versão certificada do DOU. A conversão para Markdown pode simplificar o layout; este material organiza a pesquisa e não substitui revisão jurídica.
 
 ## 1. Resultado da coleta
 
 - **33 documentos de referência baixados e identificados**;
 - **14 arquivos PDF**, incluindo 8 versões certificadas de páginas do DOU validadas quanto ao conteúdo;
-- **19 páginas oficiais em HTML**, preservadas para consulta local;
-- `manifest_downloads.json` contém URL de origem, tamanho e hash SHA-256 de cada arquivo;
+- **19 documentos oficiais em Markdown**, convertidos das páginas oficiais para leitura, pesquisa e versionamento;
+- `manifest_downloads.json` contém URL de origem, tamanho, hash SHA-256 e, para os convertidos, também o hash do HTML original;
 - Normas ISO de texto comercial **não foram copiadas de fontes não autorizadas**; seus catálogos oficiais estão indicados na seção 6.
 
 ## 2. Mapa rápido por artefato
@@ -77,26 +77,26 @@ Ligada a: [[CEREBRO]]
 
 | Documento | Arquivo local | Situação e uso |
 | --- | --- | --- |
-| Lei nº 14.133/2021 | [Lei_14133_2021.html](01_leis_e_decretos/Lei_14133_2021.html) | Lei de Licitações e Contratos Administrativos; texto atualizado no Planalto. |
-| Lei nº 13.709/2018 — LGPD | [Lei_13709_2018_LGPD.html](01_leis_e_decretos/Lei_13709_2018_LGPD.html) | Proteção de dados pessoais; texto atualizado no Planalto. |
-| Lei nº 14.129/2021 | [Lei_14129_2021_Governo_Digital.html](01_leis_e_decretos/Lei_14129_2021_Governo_Digital.html) | Base legal do Governo Digital e da ENGD. |
-| Decreto nº 9.637/2018 | [Decreto_9637_2018_PNSI_revogado.html](01_leis_e_decretos/Decreto_9637_2018_PNSI_revogado.html) | **Revogado**; preservado somente porque foi citado no e-mail. |
-| Decreto nº 12.572/2025 | [Decreto_12572_2025_PNSI_vigente.html](01_leis_e_decretos/Decreto_12572_2025_PNSI_vigente.html) | PNSI vigente; substitui o Decreto nº 9.637/2018. |
-| Decreto nº 12.573/2025 | [Decreto_12573_2025_ECiber_vigente.html](01_leis_e_decretos/Decreto_12573_2025_ECiber_vigente.html) | Estratégia Nacional de Cibersegurança vigente. |
-| Decreto nº 11.856/2023 | [Decreto_11856_2023_PNCiber.html](01_leis_e_decretos/Decreto_11856_2023_PNCiber.html) | Política Nacional de Cibersegurança e CNCiber; referência complementar atual. |
-| Decreto nº 12.069/2024 | [Decreto_12069_2024_ENGD.html](01_leis_e_decretos/Decreto_12069_2024_ENGD.html) | Formaliza a ENGD 2024–2027 e a Rede Gov.br. |
-| Decreto nº 12.198/2024 | [Decreto_12198_2024_EFGD_IND.html](01_leis_e_decretos/Decreto_12198_2024_EFGD_IND.html) | Estratégia Federal de Governo Digital e Infraestrutura Nacional de Dados; referência complementar. |
+| Lei nº 14.133/2021 | [Lei_14133_2021.html](01_leis_e_decretos/Lei_14133_2021.md) | Lei de Licitações e Contratos Administrativos; texto atualizado no Planalto. |
+| Lei nº 13.709/2018 — LGPD | [Lei_13709_2018_LGPD.html](01_leis_e_decretos/Lei_13709_2018_LGPD.md) | Proteção de dados pessoais; texto atualizado no Planalto. |
+| Lei nº 14.129/2021 | [Lei_14129_2021_Governo_Digital.html](01_leis_e_decretos/Lei_14129_2021_Governo_Digital.md) | Base legal do Governo Digital e da ENGD. |
+| Decreto nº 9.637/2018 | [Decreto_9637_2018_PNSI_revogado.html](01_leis_e_decretos/Decreto_9637_2018_PNSI_revogado.md) | **Revogado**; preservado somente porque foi citado no e-mail. |
+| Decreto nº 12.572/2025 | [Decreto_12572_2025_PNSI_vigente.html](01_leis_e_decretos/Decreto_12572_2025_PNSI_vigente.md) | PNSI vigente; substitui o Decreto nº 9.637/2018. |
+| Decreto nº 12.573/2025 | [Decreto_12573_2025_ECiber_vigente.html](01_leis_e_decretos/Decreto_12573_2025_ECiber_vigente.md) | Estratégia Nacional de Cibersegurança vigente. |
+| Decreto nº 11.856/2023 | [Decreto_11856_2023_PNCiber.html](01_leis_e_decretos/Decreto_11856_2023_PNCiber.md) | Política Nacional de Cibersegurança e CNCiber; referência complementar atual. |
+| Decreto nº 12.069/2024 | [Decreto_12069_2024_ENGD.html](01_leis_e_decretos/Decreto_12069_2024_ENGD.md) | Formaliza a ENGD 2024–2027 e a Rede Gov.br. |
+| Decreto nº 12.198/2024 | [Decreto_12198_2024_EFGD_IND.html](01_leis_e_decretos/Decreto_12198_2024_EFGD_IND.md) | Estratégia Federal de Governo Digital e Infraestrutura Nacional de Dados; referência complementar. |
 
 ### 4.2. Contratações de TIC — `02_contratacoes_tic/`
 
 | Documento | Arquivo local | Situação e uso |
 | --- | --- | --- |
-| IN SEGES/ME nº 58/2022 | [IN_SEGES_ME_58_2022_ETP.html](02_contratacoes_tic/IN_SEGES_ME_58_2022_ETP.html) | Elaboração do ETP. |
-| IN SEGES/ME nº 81/2022 | [IN_SEGES_ME_81_2022_TR.html](02_contratacoes_tic/IN_SEGES_ME_81_2022_TR.html) | Elaboração do Termo de Referência; inclui retificação indicada no portal. |
-| IN SGD/ME nº 94/2022 | [IN_SGD_ME_94_2022_consolidada.html](02_contratacoes_tic/IN_SGD_ME_94_2022_consolidada.html) | Processo de contratação de soluções de TIC; página consolidada atualizada em 2026. |
-| IN SGD/MGI nº 6/2023 | [IN_SGD_MGI_6_2023_consolidada.html](02_contratacoes_tic/IN_SGD_MGI_6_2023_consolidada.html) | Análise de alçadas; consolidada com a IN nº 86/2025. |
+| IN SEGES/ME nº 58/2022 | [IN_SEGES_ME_58_2022_ETP.html](02_contratacoes_tic/IN_SEGES_ME_58_2022_ETP.md) | Elaboração do ETP. |
+| IN SEGES/ME nº 81/2022 | [IN_SEGES_ME_81_2022_TR.html](02_contratacoes_tic/IN_SEGES_ME_81_2022_TR.md) | Elaboração do Termo de Referência; inclui retificação indicada no portal. |
+| IN SGD/ME nº 94/2022 | [IN_SGD_ME_94_2022_consolidada.html](02_contratacoes_tic/IN_SGD_ME_94_2022_consolidada.md) | Processo de contratação de soluções de TIC; página consolidada atualizada em 2026. |
+| IN SGD/MGI nº 6/2023 | [IN_SGD_MGI_6_2023_consolidada.html](02_contratacoes_tic/IN_SGD_MGI_6_2023_consolidada.md) | Análise de alçadas; consolidada com a IN nº 86/2025. |
 | IN SGD/MGI nº 86/2025 | [IN_SGD_MGI_86_2025_DOU_certificado.pdf](02_contratacoes_tic/IN_SGD_MGI_86_2025_DOU_certificado.pdf) | Versão certificada do DOU; altera a IN nº 6/2023. |
-| Portaria SGD/MGI nº 5.950/2023 | [Portaria_SGD_MGI_5950_2023_consolidada.html](02_contratacoes_tic/Portaria_SGD_MGI_5950_2023_consolidada.html) | Modelo de contratação de software e serviços de nuvem; página consolidada. |
+| Portaria SGD/MGI nº 5.950/2023 | [Portaria_SGD_MGI_5950_2023_consolidada.html](02_contratacoes_tic/Portaria_SGD_MGI_5950_2023_consolidada.md) | Modelo de contratação de software e serviços de nuvem; página consolidada. |
 | Portaria SGD/MGI nº 1.070/2023 | [Portaria_SGD_MGI_1070_2023_DOU_certificado.pdf](02_contratacoes_tic/Portaria_SGD_MGI_1070_2023_DOU_certificado.pdf) | Texto original certificado; ler com as três alterações seguintes. |
 | Portaria SGD/MGI nº 6.680/2024 | [Portaria_SGD_MGI_6680_2024_DOU_certificado.pdf](02_contratacoes_tic/Portaria_SGD_MGI_6680_2024_DOU_certificado.pdf) | Altera a Portaria nº 1.070/2023. |
 | Portaria SGD/MGI nº 6.055/2025 | [Portaria_SGD_MGI_6055_2025_DOU_certificado.pdf](02_contratacoes_tic/Portaria_SGD_MGI_6055_2025_DOU_certificado.pdf) | Altera a Portaria nº 1.070/2023. |
@@ -111,23 +111,23 @@ Ligada a: [[CEREBRO]]
 | IN GSI/PR nº 5/2021 | [IN_GSI_PR_5_2021_nuvem_DOU_certificado.pdf](03_seguranca_da_informacao/IN_GSI_PR_5_2021_nuvem_DOU_certificado.pdf) | Requisitos mínimos de segurança para uso de nuvem. |
 | IN GSI/PR nº 8/2025 | [IN_GSI_PR_8_2025_nuvem_classificada_DOU_certificado.pdf](03_seguranca_da_informacao/IN_GSI_PR_8_2025_nuvem_classificada_DOU_certificado.pdf) | Informação classificada em nuvem; complementa o regime da IN nº 5/2021. |
 | IN GSI/PR nº 3/2021 | [IN_GSI_PR_3_2021_consolidada.pdf](03_seguranca_da_informacao/IN_GSI_PR_3_2021_consolidada.pdf) | Processos de gestão de segurança da informação; referência complementar. |
-| Portal de legislação do GSI | [Portal_GSI_legislacao.html](03_seguranca_da_informacao/Portal_GSI_legislacao.html) | Ponto oficial para localizar normas complementares não nomeadas no e-mail. |
+| Portal de legislação do GSI | [Portal_GSI_legislacao.html](03_seguranca_da_informacao/Portal_GSI_legislacao.md) | Ponto oficial para localizar normas complementares não nomeadas no e-mail. |
 
 ### 4.4. Governo digital — `04_governo_digital/`
 
 | Documento | Arquivo local | Situação e uso |
 | --- | --- | --- |
 | Portaria SGD/MGI nº 5.395/2026 | [Portaria_SGD_MGI_5395_2026_ENGD_revisao.pdf](04_governo_digital/Portaria_SGD_MGI_5395_2026_ENGD_revisao.pdf) | Revisão atual das recomendações da ENGD 2024–2027. |
-| Portal da ENGD | [Portal_ENGD.html](04_governo_digital/Portal_ENGD.html) | Contexto, objetivos, legislação e documentos relacionados. |
+| Portal da ENGD | [Portal_ENGD.html](04_governo_digital/Portal_ENGD.md) | Contexto, objetivos, legislação e documentos relacionados. |
 
 ### 4.5. Guias, modelos e catálogos — `05_guias_modelos_e_catalogos/`
 
 | Documento | Arquivo local | Situação e uso |
 | --- | --- | --- |
 | Instrumento AGU/MGI para contratação de TIC | [AGU_IPP_Contratacao_Solucoes_TIC.pdf](05_guias_modelos_e_catalogos/AGU_IPP_Contratacao_Solucoes_TIC.pdf) | Guia oficial de instrução processual e preenchimento de documentos de TIC. |
-| Portal de modelos da AGU | [AGU_Modelos_Licitacoes_Contratos.html](05_guias_modelos_e_catalogos/AGU_Modelos_Licitacoes_Contratos.html) | Modelos de editais, contratos e orientações; verificar adequação ao caso com a Funai. |
-| Templates de artefatos de TIC | [Governo_Digital_Templates_Listas_Verificacao.html](05_guias_modelos_e_catalogos/Governo_Digital_Templates_Listas_Verificacao.html) | Página oficial com DFD, ETP, TR, gerenciamento de riscos, contratos e listas de verificação. |
-| Catálogos de Soluções de TIC | [Governo_Digital_Catalogos_Solucoes_TIC.html](05_guias_modelos_e_catalogos/Governo_Digital_Catalogos_Solucoes_TIC.html) | Catálogos com condições padronizadas; apoio às declarações de consulta e pesquisas. |
+| Portal de modelos da AGU | [AGU_Modelos_Licitacoes_Contratos.html](05_guias_modelos_e_catalogos/AGU_Modelos_Licitacoes_Contratos.md) | Modelos de editais, contratos e orientações; verificar adequação ao caso com a Funai. |
+| Templates de artefatos de TIC | [Governo_Digital_Templates_Listas_Verificacao.html](05_guias_modelos_e_catalogos/Governo_Digital_Templates_Listas_Verificacao.md) | Página oficial com DFD, ETP, TR, gerenciamento de riscos, contratos e listas de verificação. |
+| Catálogos de Soluções de TIC | [Governo_Digital_Catalogos_Solucoes_TIC.html](05_guias_modelos_e_catalogos/Governo_Digital_Catalogos_Solucoes_TIC.md) | Catálogos com condições padronizadas; apoio às declarações de consulta e pesquisas. |
 
 ### 4.6. Referências técnicas públicas — `06_referencias_tecnicas_publicas/`
 

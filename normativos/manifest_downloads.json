@@ -4,111 +4,137 @@
   "total": 33,
   "sucesso": 33,
   "erros": 0,
-  "observacao": "Arquivos HTML preservam páginas oficiais; arquivos PDF foram validados pela assinatura %PDF. O índice em INDICE.md explica vigência e limitações.",
+  "observacao": "Os 19 documentos HTML foram convertidos para Markdown e os 14 PDFs foram preservados. Cada arquivo Markdown mantém a URL oficial de origem. Em divergências, prevalecem a fonte oficial e a versão certificada do DOU.",
   "documentos": [
     {
       "titulo": "Lei nº 14.133/2021 — Licitações e Contratos Administrativos",
-      "arquivo": "01_leis_e_decretos\\Lei_14133_2021.html",
+      "arquivo": "01_leis_e_decretos\\Lei_14133_2021.md",
       "url_origem": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm",
-      "status": "baixado_anteriormente",
-      "bytes": 649705,
-      "sha256": "894472bd40fafa38319d915cee22321cc230d493f693615d0e5122a3719d3d54"
+      "status": "convertido_para_markdown",
+      "bytes": 317064,
+      "sha256": "c26c86448fb7a092b0a60fd912c4d49606262b07816bc00be9cff8f68c9d13d4",
+      "hash_html_original": "894472bd40fafa38319d915cee22321cc230d493f693615d0e5122a3719d3d54",
+      "content_type": "text/markdown; charset=utf-8"
     },
     {
       "titulo": "Lei nº 13.709/2018 — LGPD",
-      "arquivo": "01_leis_e_decretos\\Lei_13709_2018_LGPD.html",
+      "arquivo": "01_leis_e_decretos\\Lei_13709_2018_LGPD.md",
       "url_origem": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm",
-      "status": "baixado_anteriormente",
-      "bytes": 310252,
-      "sha256": "68b5d850bb30902d345513294b9f1048c0bb90b6f24c9f8fc017814924f0850a"
+      "status": "convertido_para_markdown",
+      "bytes": 140649,
+      "sha256": "77bb00705eb40678d0a9876178da4b1ca67b41d3c2f48862541c6e0ad1530d4b",
+      "hash_html_original": "68b5d850bb30902d345513294b9f1048c0bb90b6f24c9f8fc017814924f0850a",
+      "content_type": "text/markdown; charset=utf-8"
     },
     {
       "titulo": "Lei nº 14.129/2021 — Governo Digital",
-      "arquivo": "01_leis_e_decretos\\Lei_14129_2021_Governo_Digital.html",
+      "arquivo": "01_leis_e_decretos\\Lei_14129_2021_Governo_Digital.md",
       "url_origem": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14129.htm",
-      "status": "baixado_anteriormente",
-      "bytes": 141539,
-      "sha256": "ff132ff3806e44ec6f79cac61cd84905f63daceb780eb74f7e8c971650888ddb"
+      "status": "convertido_para_markdown",
+      "bytes": 53205,
+      "sha256": "12183d998a9b93354bd60e6d2ad615f8f0d7bebef620024b895a912f33546521",
+      "hash_html_original": "ff132ff3806e44ec6f79cac61cd84905f63daceb780eb74f7e8c971650888ddb",
+      "content_type": "text/markdown; charset=utf-8"
     },
     {
       "titulo": "Decreto nº 9.637/2018 — PNSI; revogado em 2025",
-      "arquivo": "01_leis_e_decretos\\Decreto_9637_2018_PNSI_revogado.html",
+      "arquivo": "01_leis_e_decretos\\Decreto_9637_2018_PNSI_revogado.md",
       "url_origem": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/decreto/d9637.htm",
-      "status": "baixado_anteriormente",
-      "bytes": 108583,
-      "sha256": "02fa5fdd18723a3caee7ecd8f0f8606c23ee3da8a369a1af0c769093eb405a81"
+      "status": "convertido_para_markdown",
+      "bytes": 39164,
+      "sha256": "01edec9a6679b68aa9a3434c542f54e7569ac83d2c7c94649212d271f9786d44",
+      "hash_html_original": "02fa5fdd18723a3caee7ecd8f0f8606c23ee3da8a369a1af0c769093eb405a81",
+      "content_type": "text/markdown; charset=utf-8"
     },
     {
       "titulo": "Decreto nº 12.572/2025 — PNSI vigente",
-      "arquivo": "01_leis_e_decretos\\Decreto_12572_2025_PNSI_vigente.html",
+      "arquivo": "01_leis_e_decretos\\Decreto_12572_2025_PNSI_vigente.md",
       "url_origem": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/decreto/d12572.htm",
-      "status": "baixado_anteriormente",
-      "bytes": 38308,
-      "sha256": "f336fb985f71e493423ba49b136a87a06688a4a0f58be5ebe3133e5f14be7872"
+      "status": "convertido_para_markdown",
+      "bytes": 9032,
+      "sha256": "1ab76bfc2de70663ebd25238e9820b84eaeb30ae482f2318d803573fd5bb6eb7",
+      "hash_html_original": "f336fb985f71e493423ba49b136a87a06688a4a0f58be5ebe3133e5f14be7872",
+      "content_type": "text/markdown; charset=utf-8"
     },
     {
       "titulo": "Decreto nº 12.573/2025 — Estratégia Nacional de Cibersegurança",
-      "arquivo": "01_leis_e_decretos\\Decreto_12573_2025_ECiber_vigente.html",
+      "arquivo": "01_leis_e_decretos\\Decreto_12573_2025_ECiber_vigente.md",
       "url_origem": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/decreto/d12573.htm",
-      "status": "baixado_anteriormente",
-      "bytes": 46213,
-      "sha256": "b07e8bc8a6074fd46972cd80d787b32397b8853069d5e48741ddc732fb0e1ecd"
+      "status": "convertido_para_markdown",
+      "bytes": 13780,
+      "sha256": "ae1af546837fc49de6ec1174357364c21f5d8c0f401f9462ca5eac2ab1ffcc1f",
+      "hash_html_original": "b07e8bc8a6074fd46972cd80d787b32397b8853069d5e48741ddc732fb0e1ecd",
+      "content_type": "text/markdown; charset=utf-8"
     },
     {
       "titulo": "Decreto nº 11.856/2023 — Política Nacional de Cibersegurança",
-      "arquivo": "01_leis_e_decretos\\Decreto_11856_2023_PNCiber.html",
+      "arquivo": "01_leis_e_decretos\\Decreto_11856_2023_PNCiber.md",
       "url_origem": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/decreto/d11856.htm",
-      "status": "baixado_anteriormente",
-      "bytes": 40885,
-      "sha256": "0096d81eb89b6c5fca15bda3bf6d196e16739c6a461e3bb43ca35878bdb2264c"
+      "status": "convertido_para_markdown",
+      "bytes": 10882,
+      "sha256": "d6f73d7a8a73a97f327a06f73c99376784ba1f5577b0f9582e5c74ce91bd8cb2",
+      "hash_html_original": "0096d81eb89b6c5fca15bda3bf6d196e16739c6a461e3bb43ca35878bdb2264c",
+      "content_type": "text/markdown; charset=utf-8"
     },
     {
       "titulo": "Decreto nº 12.069/2024 — Estratégia Nacional de Governo Digital",
-      "arquivo": "01_leis_e_decretos\\Decreto_12069_2024_ENGD.html",
+      "arquivo": "01_leis_e_decretos\\Decreto_12069_2024_ENGD.md",
       "url_origem": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2024/decreto/d12069.htm",
-      "status": "baixado_anteriormente",
-      "bytes": 53556,
-      "sha256": "a9afd3719cbdbe0a24b8a27ff28944dbd61ba3f02ca160a2e7b221c8087566f2"
+      "status": "convertido_para_markdown",
+      "bytes": 18778,
+      "sha256": "03020c7b1b497d902feffc7b6a739bdd32da1804f6e0ffe52cba91fd07472f6c",
+      "hash_html_original": "a9afd3719cbdbe0a24b8a27ff28944dbd61ba3f02ca160a2e7b221c8087566f2",
+      "content_type": "text/markdown; charset=utf-8"
     },
     {
       "titulo": "Decreto nº 12.198/2024 — Estratégia Federal de Governo Digital e Infraestrutura Nacional de Dados",
-      "arquivo": "01_leis_e_decretos\\Decreto_12198_2024_EFGD_IND.html",
+      "arquivo": "01_leis_e_decretos\\Decreto_12198_2024_EFGD_IND.md",
       "url_origem": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2024/decreto/d12198.htm",
-      "status": "baixado_anteriormente",
-      "bytes": 31738,
-      "sha256": "66258fdcb8df24e243f9d6d7307998ab6a16ccb04327122c946ce538abf30417"
+      "status": "convertido_para_markdown",
+      "bytes": 8635,
+      "sha256": "2f5b44d41d4685134d9698df0f22d63813dfb83ba9f62c42521e03dfaced22ac",
+      "hash_html_original": "66258fdcb8df24e243f9d6d7307998ab6a16ccb04327122c946ce538abf30417",
+      "content_type": "text/markdown; charset=utf-8"
     },
     {
       "titulo": "IN SEGES/ME nº 58/2022 — Estudo Técnico Preliminar",
-      "arquivo": "02_contratacoes_tic\\IN_SEGES_ME_58_2022_ETP.html",
+      "arquivo": "02_contratacoes_tic\\IN_SEGES_ME_58_2022_ETP.md",
       "url_origem": "https://www.gov.br/compras/pt-br/acesso-a-informacao/legislacao/instrucoes-normativas/instrucao-normativa-seges-no-58-de-8-de-agosto-de-2022",
-      "status": "baixado_anteriormente",
-      "bytes": 193986,
-      "sha256": "f49ae19100b5f9cbefddeb60774fe3b6c87e79ecd24a0a0fadb41a894b176e7f"
+      "status": "convertido_para_markdown",
+      "bytes": 14693,
+      "sha256": "2a1fd8c92f04a4b3980e76c75abc85702006c3b7c3ea2fc8ec23ab08dc4fef60",
+      "hash_html_original": "f49ae19100b5f9cbefddeb60774fe3b6c87e79ecd24a0a0fadb41a894b176e7f",
+      "content_type": "text/markdown; charset=utf-8"
     },
     {
       "titulo": "IN SEGES/ME nº 81/2022 — Termo de Referência",
-      "arquivo": "02_contratacoes_tic\\IN_SEGES_ME_81_2022_TR.html",
+      "arquivo": "02_contratacoes_tic\\IN_SEGES_ME_81_2022_TR.md",
       "url_origem": "https://www.gov.br/compras/pt-br/acesso-a-informacao/legislacao/instrucoes-normativas/instrucao-normativa-seges-me-no-81-de-25-de-novembro-de-2022",
-      "status": "baixado_anteriormente",
-      "bytes": 212226,
-      "sha256": "97bd4fefbb1cafe05d3cbcc1314dbb2143386bbd7d2c6f89b1e5309f11058386"
+      "status": "convertido_para_markdown",
+      "bytes": 12251,
+      "sha256": "02570280c1bf4751fbf050ab4af019fe7bdd1f7fed4b2ec36539a18ef1681c92",
+      "hash_html_original": "97bd4fefbb1cafe05d3cbcc1314dbb2143386bbd7d2c6f89b1e5309f11058386",
+      "content_type": "text/markdown; charset=utf-8"
     },
     {
       "titulo": "IN SGD/ME nº 94/2022 — contratação de soluções de TIC; texto consolidado",
-      "arquivo": "02_contratacoes_tic\\IN_SGD_ME_94_2022_consolidada.html",
+      "arquivo": "02_contratacoes_tic\\IN_SGD_ME_94_2022_consolidada.md",
       "url_origem": "https://www.gov.br/governodigital/pt-br/contratacoes-de-tic/legislacao/processo-de-contratacao-de-solucoes-de-tic-regido-pela-lei-ndeg-14-133-de-2021",
-      "status": "baixado_anteriormente",
-      "bytes": 304544,
-      "sha256": "928a2d79ee57e2a7d3a1c716801659f8e7858fb5bc8f0b399618fefa7581e51e"
+      "status": "convertido_para_markdown",
+      "bytes": 101552,
+      "sha256": "71e9c27b83cd5017a0e663cab7ec529d29ca5f60945f87bf08bebc62a8baf565",
+      "hash_html_original": "928a2d79ee57e2a7d3a1c716801659f8e7858fb5bc8f0b399618fefa7581e51e",
+      "content_type": "text/markdown; charset=utf-8"
     },
     {
       "titulo": "IN SGD/MGI nº 6/2023 — análise de alçadas; texto consolidado com IN nº 86/2025",
-      "arquivo": "02_contratacoes_tic\\IN_SGD_MGI_6_2023_consolidada.html",
+      "arquivo": "02_contratacoes_tic\\IN_SGD_MGI_6_2023_consolidada.md",
       "url_origem": "https://www.gov.br/governodigital/pt-br/contratacoes-de-tic/legislacao/analise-de-alcadas-regido-pela-lei-ndeg-14-333-de-2021",
-      "status": "baixado_anteriormente",
-      "bytes": 191694,
-      "sha256": "faee24c489b1e7dc2ae973a6c693023c4b5a3e9d9979aadb51ec4fb0a0d045ad"
+      "status": "convertido_para_markdown",
+      "bytes": 11868,
+      "sha256": "e38599d8ef01c26f0eba271e5809ba449f5e349a47bba474c81bad566d93f154",
+      "hash_html_original": "faee24c489b1e7dc2ae973a6c693023c4b5a3e9d9979aadb51ec4fb0a0d045ad",
+      "content_type": "text/markdown; charset=utf-8"
     },
     {
       "titulo": "IN SGD/MGI nº 86/2025 — altera a IN nº 6/2023; versão certificada do DOU",
@@ -122,11 +148,13 @@
     },
     {
       "titulo": "Portaria SGD/MGI nº 5.950/2023 — software e computação em nuvem; texto consolidado",
-      "arquivo": "02_contratacoes_tic\\Portaria_SGD_MGI_5950_2023_consolidada.html",
+      "arquivo": "02_contratacoes_tic\\Portaria_SGD_MGI_5950_2023_consolidada.md",
       "url_origem": "https://www.gov.br/governodigital/pt-br/contratacoes-de-tic/legislacao/modelo-de-contratacao-de-software-e-servicos-em-nuvem/vigentes/portaria-sgd-mgi-no-5-950-de-26-de-outubro-de-2023",
-      "status": "baixado_anteriormente",
-      "bytes": 437245,
-      "sha256": "7c2d56956d2546a69012d4221952d00cf97a9f7ff052649893de771468fb894f"
+      "status": "convertido_para_markdown",
+      "bytes": 223019,
+      "sha256": "fe46a1a0ac69d72f6e6ddb18de98df0b9ff01a76f44dee3e678a5babd05fa5ff",
+      "hash_html_original": "7c2d56956d2546a69012d4221952d00cf97a9f7ff052649893de771468fb894f",
+      "content_type": "text/markdown; charset=utf-8"
     },
     {
       "titulo": "Portaria SGD/MGI nº 1.070/2023 — operação de infraestrutura; versão certificada do DOU, acompanhada das alterações posteriores",
@@ -216,11 +244,13 @@
     },
     {
       "titulo": "Portal oficial com leis, decretos, INs e normas complementares do GSI",
-      "arquivo": "03_seguranca_da_informacao\\Portal_GSI_legislacao.html",
+      "arquivo": "03_seguranca_da_informacao\\Portal_GSI_legislacao.md",
       "url_origem": "https://www.gov.br/gsi/pt-br/seguranca-da-informacao-e-cibernetica/legislacao",
-      "status": "baixado_anteriormente",
-      "bytes": 146317,
-      "sha256": "62f1b07c37f0d0be2f9f4678c4b5d08d0c51ac81f82f58215fff78d8c2a7fd94"
+      "status": "convertido_para_markdown",
+      "bytes": 3197,
+      "sha256": "624e6635ba9b4723e46c562dd3f00b1b2e5a6874fab30ffe2baa0b5243b4e260",
+      "hash_html_original": "62f1b07c37f0d0be2f9f4678c4b5d08d0c51ac81f82f58215fff78d8c2a7fd94",
+      "content_type": "text/markdown; charset=utf-8"
     },
     {
       "titulo": "Portaria SGD/MGI nº 5.395/2026 — revisão das recomendações da ENGD 2024–2027",
@@ -232,11 +262,13 @@
     },
     {
       "titulo": "Portal oficial da Estratégia Nacional de Governo Digital",
-      "arquivo": "04_governo_digital\\Portal_ENGD.html",
+      "arquivo": "04_governo_digital\\Portal_ENGD.md",
       "url_origem": "https://www.gov.br/governodigital/pt-br/estrategias-e-governanca-digital/estrategianacional/estrategia-nacional-de-governo-digital",
-      "status": "baixado_anteriormente",
-      "bytes": 170992,
-      "sha256": "5900dfbfbae78776ac0a16a575da687b552a3789a19fcd28181496b747b6273e"
+      "status": "convertido_para_markdown",
+      "bytes": 6791,
+      "sha256": "bb6295b904926fed3f56035c4333205b406a54bd77915b9365fdd508d74b04d5",
+      "hash_html_original": "5900dfbfbae78776ac0a16a575da687b552a3789a19fcd28181496b747b6273e",
+      "content_type": "text/markdown; charset=utf-8"
     },
     {
       "titulo": "AGU/MGI — Instrumento de Padronização dos Procedimentos de Contratação de Soluções de TIC",
@@ -248,27 +280,33 @@
     },
     {
       "titulo": "Portal oficial de modelos de licitações e contratos da AGU",
-      "arquivo": "05_guias_modelos_e_catalogos\\AGU_Modelos_Licitacoes_Contratos.html",
+      "arquivo": "05_guias_modelos_e_catalogos\\AGU_Modelos_Licitacoes_Contratos.md",
       "url_origem": "https://www.gov.br/agu/pt-br/composicao/cgu/cgu/modelos/licitacoesecontratos",
-      "status": "baixado_anteriormente",
-      "bytes": 227201,
-      "sha256": "46f0b629fa8584249d3c24e2856d60ce508c9d0440585dfd0f00d72e7ac08a77"
+      "status": "convertido_para_markdown",
+      "bytes": 7531,
+      "sha256": "fbb4193ac7ceb2b65cbd404a69c8286efc43fc27a584fc9b6f0c84428c6d7dc3",
+      "hash_html_original": "46f0b629fa8584249d3c24e2856d60ce508c9d0440585dfd0f00d72e7ac08a77",
+      "content_type": "text/markdown; charset=utf-8"
     },
     {
       "titulo": "Templates oficiais de artefatos e listas de verificação para contratação de TIC",
-      "arquivo": "05_guias_modelos_e_catalogos\\Governo_Digital_Templates_Listas_Verificacao.html",
+      "arquivo": "05_guias_modelos_e_catalogos\\Governo_Digital_Templates_Listas_Verificacao.md",
       "url_origem": "https://www.gov.br/governodigital/pt-br/contratacoes-de-tic/orientacoes-e-apoio-especializado/templates-de-artefatos-para-contratacao-e-lista-de-verificacao",
-      "status": "baixado_anteriormente",
-      "bytes": 171870,
-      "sha256": "b50d159a1b1e11415ec601ef2883784f5cd4a4e063ec3a835d2506f831b3044f"
+      "status": "convertido_para_markdown",
+      "bytes": 13245,
+      "sha256": "4fed5f01c5a7bf72112ef6bb7cfd5cab9f9fc0358698dcf451681b593ee80109",
+      "hash_html_original": "b50d159a1b1e11415ec601ef2883784f5cd4a4e063ec3a835d2506f831b3044f",
+      "content_type": "text/markdown; charset=utf-8"
     },
     {
       "titulo": "Catálogos de Soluções de TIC com Condições Padronizadas",
-      "arquivo": "05_guias_modelos_e_catalogos\\Governo_Digital_Catalogos_Solucoes_TIC.html",
+      "arquivo": "05_guias_modelos_e_catalogos\\Governo_Digital_Catalogos_Solucoes_TIC.md",
       "url_origem": "https://www.gov.br/governodigital/pt-br/contratacoes-de-tic/catalogo-de-solucoes-de-tic",
-      "status": "baixado_anteriormente",
-      "bytes": 211384,
-      "sha256": "40eceb965ae5ec0a175709ea3aef66fb5fb90f3ead06cc1224109cd74101ebfd"
+      "status": "convertido_para_markdown",
+      "bytes": 21655,
+      "sha256": "8253706440e74d24ec16c1388c3b9bee3c0d75b90af1b60d830b6b4169fdb389",
+      "hash_html_original": "40eceb965ae5ec0a175709ea3aef66fb5fb90f3ead06cc1224109cd74101ebfd",
+      "content_type": "text/markdown; charset=utf-8"
     },
     {
       "titulo": "Guia público ISO sobre seleção e uso da família ISO 9000; não substitui as normas comerciais",

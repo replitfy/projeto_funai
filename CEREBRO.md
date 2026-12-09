@@ -335,7 +335,7 @@ A coleta oficial está em `normativos/`, com índice em [[normativos/INDICE]] e 
 
 ### Downloads e limitações
 
-- Foram organizados **33 documentos oficiais**, sendo 14 PDFs e 19 HTMLs, além do índice e do manifesto.
+- Foram organizados **33 documentos oficiais**, sendo 14 PDFs e 19 documentos em Markdown, além do índice e do manifesto.
 - O texto integral de normas ISO é comercial; não foram usadas cópias não autorizadas. O índice contém os catálogos oficiais e um guia público gratuito da família ISO 9000.
 - A expressão genérica “normas complementares de segurança cibernética” não identifica todos os documentos exigidos. O portal do GSI e os principais atos atuais foram incluídos, mas a pasta institucional prometida por José continua necessária.
 
