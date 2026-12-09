@@ -1,0 +1,290 @@
+{
+  "projeto": "Funai — CMR",
+  "data_coleta": "2026-12-09",
+  "total": 33,
+  "sucesso": 33,
+  "erros": 0,
+  "observacao": "Arquivos HTML preservam páginas oficiais; arquivos PDF foram validados pela assinatura %PDF. O índice em INDICE.md explica vigência e limitações.",
+  "documentos": [
+    {
+      "titulo": "Lei nº 14.133/2021 — Licitações e Contratos Administrativos",
+      "arquivo": "01_leis_e_decretos\\Lei_14133_2021.html",
+      "url_origem": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm",
+      "status": "baixado_anteriormente",
+      "bytes": 649705,
+      "sha256": "894472bd40fafa38319d915cee22321cc230d493f693615d0e5122a3719d3d54"
+    },
+    {
+      "titulo": "Lei nº 13.709/2018 — LGPD",
+      "arquivo": "01_leis_e_decretos\\Lei_13709_2018_LGPD.html",
+      "url_origem": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm",
+      "status": "baixado_anteriormente",
+      "bytes": 310252,
+      "sha256": "68b5d850bb30902d345513294b9f1048c0bb90b6f24c9f8fc017814924f0850a"
+    },
+    {
+      "titulo": "Lei nº 14.129/2021 — Governo Digital",
+      "arquivo": "01_leis_e_decretos\\Lei_14129_2021_Governo_Digital.html",
+      "url_origem": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14129.htm",
+      "status": "baixado_anteriormente",
+      "bytes": 141539,
+      "sha256": "ff132ff3806e44ec6f79cac61cd84905f63daceb780eb74f7e8c971650888ddb"
+    },
+    {
+      "titulo": "Decreto nº 9.637/2018 — PNSI; revogado em 2025",
+      "arquivo": "01_leis_e_decretos\\Decreto_9637_2018_PNSI_revogado.html",
+      "url_origem": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/decreto/d9637.htm",
+      "status": "baixado_anteriormente",
+      "bytes": 108583,
+      "sha256": "02fa5fdd18723a3caee7ecd8f0f8606c23ee3da8a369a1af0c769093eb405a81"
+    },
+    {
+      "titulo": "Decreto nº 12.572/2025 — PNSI vigente",
+      "arquivo": "01_leis_e_decretos\\Decreto_12572_2025_PNSI_vigente.html",
+      "url_origem": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/decreto/d12572.htm",
+      "status": "baixado_anteriormente",
+      "bytes": 38308,
+      "sha256": "f336fb985f71e493423ba49b136a87a06688a4a0f58be5ebe3133e5f14be7872"
+    },
+    {
+      "titulo": "Decreto nº 12.573/2025 — Estratégia Nacional de Cibersegurança",
+      "arquivo": "01_leis_e_decretos\\Decreto_12573_2025_ECiber_vigente.html",
+      "url_origem": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/decreto/d12573.htm",
+      "status": "baixado_anteriormente",
+      "bytes": 46213,
+      "sha256": "b07e8bc8a6074fd46972cd80d787b32397b8853069d5e48741ddc732fb0e1ecd"
+    },
+    {
+      "titulo": "Decreto nº 11.856/2023 — Política Nacional de Cibersegurança",
+      "arquivo": "01_leis_e_decretos\\Decreto_11856_2023_PNCiber.html",
+      "url_origem": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/decreto/d11856.htm",
+      "status": "baixado_anteriormente",
+      "bytes": 40885,
+      "sha256": "0096d81eb89b6c5fca15bda3bf6d196e16739c6a461e3bb43ca35878bdb2264c"
+    },
+    {
+      "titulo": "Decreto nº 12.069/2024 — Estratégia Nacional de Governo Digital",
+      "arquivo": "01_leis_e_decretos\\Decreto_12069_2024_ENGD.html",
+      "url_origem": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2024/decreto/d12069.htm",
+      "status": "baixado_anteriormente",
+      "bytes": 53556,
+      "sha256": "a9afd3719cbdbe0a24b8a27ff28944dbd61ba3f02ca160a2e7b221c8087566f2"
+    },
+    {
+      "titulo": "Decreto nº 12.198/2024 — Estratégia Federal de Governo Digital e Infraestrutura Nacional de Dados",
+      "arquivo": "01_leis_e_decretos\\Decreto_12198_2024_EFGD_IND.html",
+      "url_origem": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2024/decreto/d12198.htm",
+      "status": "baixado_anteriormente",
+      "bytes": 31738,
+      "sha256": "66258fdcb8df24e243f9d6d7307998ab6a16ccb04327122c946ce538abf30417"
+    },
+    {
+      "titulo": "IN SEGES/ME nº 58/2022 — Estudo Técnico Preliminar",
+      "arquivo": "02_contratacoes_tic\\IN_SEGES_ME_58_2022_ETP.html",
+      "url_origem": "https://www.gov.br/compras/pt-br/acesso-a-informacao/legislacao/instrucoes-normativas/instrucao-normativa-seges-no-58-de-8-de-agosto-de-2022",
+      "status": "baixado_anteriormente",
+      "bytes": 193986,
+      "sha256": "f49ae19100b5f9cbefddeb60774fe3b6c87e79ecd24a0a0fadb41a894b176e7f"
+    },
+    {
+      "titulo": "IN SEGES/ME nº 81/2022 — Termo de Referência",
+      "arquivo": "02_contratacoes_tic\\IN_SEGES_ME_81_2022_TR.html",
+      "url_origem": "https://www.gov.br/compras/pt-br/acesso-a-informacao/legislacao/instrucoes-normativas/instrucao-normativa-seges-me-no-81-de-25-de-novembro-de-2022",
+      "status": "baixado_anteriormente",
+      "bytes": 212226,
+      "sha256": "97bd4fefbb1cafe05d3cbcc1314dbb2143386bbd7d2c6f89b1e5309f11058386"
+    },
+    {
+      "titulo": "IN SGD/ME nº 94/2022 — contratação de soluções de TIC; texto consolidado",
+      "arquivo": "02_contratacoes_tic\\IN_SGD_ME_94_2022_consolidada.html",
+      "url_origem": "https://www.gov.br/governodigital/pt-br/contratacoes-de-tic/legislacao/processo-de-contratacao-de-solucoes-de-tic-regido-pela-lei-ndeg-14-133-de-2021",
+      "status": "baixado_anteriormente",
+      "bytes": 304544,
+      "sha256": "928a2d79ee57e2a7d3a1c716801659f8e7858fb5bc8f0b399618fefa7581e51e"
+    },
+    {
+      "titulo": "IN SGD/MGI nº 6/2023 — análise de alçadas; texto consolidado com IN nº 86/2025",
+      "arquivo": "02_contratacoes_tic\\IN_SGD_MGI_6_2023_consolidada.html",
+      "url_origem": "https://www.gov.br/governodigital/pt-br/contratacoes-de-tic/legislacao/analise-de-alcadas-regido-pela-lei-ndeg-14-333-de-2021",
+      "status": "baixado_anteriormente",
+      "bytes": 191694,
+      "sha256": "faee24c489b1e7dc2ae973a6c693023c4b5a3e9d9979aadb51ec4fb0a0d045ad"
+    },
+    {
+      "titulo": "IN SGD/MGI nº 86/2025 — altera a IN nº 6/2023; versão certificada do DOU",
+      "arquivo": "02_contratacoes_tic\\IN_SGD_MGI_86_2025_DOU_certificado.pdf",
+      "url_origem": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=515&pagina=140&data=30/07/2025&captchafield=firstAccess",
+      "status": "baixado",
+      "bytes": 730828,
+      "sha256": "e46fd7a0dc19fbd81c54ffd3e285ef7ef3ffb396cd9e3660dfe11539fc890f5e",
+      "content_type": "application/pdf",
+      "url_final": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=515&pagina=140&data=30/07/2025&captchafield=firstAccess"
+    },
+    {
+      "titulo": "Portaria SGD/MGI nº 5.950/2023 — software e computação em nuvem; texto consolidado",
+      "arquivo": "02_contratacoes_tic\\Portaria_SGD_MGI_5950_2023_consolidada.html",
+      "url_origem": "https://www.gov.br/governodigital/pt-br/contratacoes-de-tic/legislacao/modelo-de-contratacao-de-software-e-servicos-em-nuvem/vigentes/portaria-sgd-mgi-no-5-950-de-26-de-outubro-de-2023",
+      "status": "baixado_anteriormente",
+      "bytes": 437245,
+      "sha256": "7c2d56956d2546a69012d4221952d00cf97a9f7ff052649893de771468fb894f"
+    },
+    {
+      "titulo": "Portaria SGD/MGI nº 1.070/2023 — operação de infraestrutura; versão certificada do DOU, acompanhada das alterações posteriores",
+      "arquivo": "02_contratacoes_tic\\Portaria_SGD_MGI_1070_2023_DOU_certificado.pdf",
+      "url_origem": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=515&pagina=53&data=06/06/2023&captchafield=firstAccess",
+      "status": "baixado",
+      "bytes": 723058,
+      "sha256": "b5d1787ef4c2022447bceda0d3e229893013111d73282cee67939a6eea2d4e5b",
+      "content_type": "application/pdf",
+      "url_final": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=515&pagina=53&data=06/06/2023&captchafield=firstAccess"
+    },
+    {
+      "titulo": "Portaria SGD/MGI nº 6.680/2024 — altera a Portaria nº 1.070/2023; versão certificada do DOU",
+      "arquivo": "02_contratacoes_tic\\Portaria_SGD_MGI_6680_2024_DOU_certificado.pdf",
+      "url_origem": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=515&pagina=53&data=09/10/2024&captchafield=firstAccess",
+      "status": "baixado",
+      "bytes": 191555,
+      "sha256": "00b8a955e49617bb6005c45c58aac4e572dcd39bde4a3479b28c677967f5a552",
+      "content_type": "application/pdf",
+      "url_final": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=515&pagina=53&data=09/10/2024&captchafield=firstAccess"
+    },
+    {
+      "titulo": "Portaria SGD/MGI nº 6.055/2025 — altera a Portaria nº 1.070/2023; versão certificada do DOU",
+      "arquivo": "02_contratacoes_tic\\Portaria_SGD_MGI_6055_2025_DOU_certificado.pdf",
+      "url_origem": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=515&pagina=70&data=28/08/2025&captchafield=firstAccess",
+      "status": "baixado",
+      "bytes": 193318,
+      "sha256": "c9401080c42a669767ee752d8e92016ec07cbe688bad5774e2693df0c04e01e6",
+      "content_type": "application/pdf",
+      "url_final": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=515&pagina=70&data=28/08/2025&captchafield=firstAccess"
+    },
+    {
+      "titulo": "Portaria SGD/MGI nº 5.921/2026 — altera a Portaria nº 1.070/2023; versão certificada do DOU",
+      "arquivo": "02_contratacoes_tic\\Portaria_SGD_MGI_5921_2026_DOU_certificado.pdf",
+      "url_origem": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=515&pagina=46&data=24/07/2026&captchafield=firstAccess",
+      "status": "baixado",
+      "bytes": 193822,
+      "sha256": "6f44a91e135b083d9848ece9a3183b74d42db53ec5098367314d184293dfabbe",
+      "content_type": "application/pdf",
+      "url_final": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=515&pagina=46&data=24/07/2026&captchafield=firstAccess"
+    },
+    {
+      "titulo": "IN GSI/PR nº 1/2020 — estrutura de gestão de segurança; texto consolidado com IN nº 9/2026",
+      "arquivo": "03_seguranca_da_informacao\\IN_GSI_PR_1_2020_consolidada_com_IN9_2026.pdf",
+      "url_origem": "https://www.gov.br/gsi/pt-br/acesso-a-informacao/institucional/sobre%20o%20gsi/apoio/in01_2020_consolidada_com_in_09_2026.pdf",
+      "status": "baixado_anteriormente",
+      "bytes": 543562,
+      "sha256": "fcd209e966f07a7b48e4ffdb48aed0237b28a434f0fb497dcf6d643b356155e0"
+    },
+    {
+      "titulo": "IN GSI/PR nº 9/2026 — altera a IN nº 1/2020; versão certificada do DOU",
+      "arquivo": "03_seguranca_da_informacao\\IN_GSI_PR_9_2026_DOU_certificado.pdf",
+      "url_origem": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=515&pagina=14&data=09/01/2026&captchafield=firstAccess",
+      "status": "baixado",
+      "bytes": 215669,
+      "sha256": "914918777287f0a4328442a857c9c26bf91eb48a70ff20d608b908c127fc060a",
+      "content_type": "application/pdf",
+      "url_final": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=515&pagina=14&data=09/01/2026&captchafield=firstAccess"
+    },
+    {
+      "titulo": "IN GSI/PR nº 5/2021 — requisitos mínimos de segurança para nuvem; versão certificada do DOU",
+      "arquivo": "03_seguranca_da_informacao\\IN_GSI_PR_5_2021_nuvem_DOU_certificado.pdf",
+      "url_origem": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=515&pagina=2&data=31/08/2021&captchafield=firstAccess",
+      "status": "baixado",
+      "bytes": 1179451,
+      "sha256": "5db1df21e9f68dc32fcbedfbacde41f8eed2dc35ae61c17248e5b3045f09e799",
+      "content_type": "application/pdf",
+      "url_final": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=515&pagina=2&data=31/08/2021&captchafield=firstAccess"
+    },
+    {
+      "titulo": "IN GSI/PR nº 8/2025 — informação classificada em nuvem; versão certificada do DOU",
+      "arquivo": "03_seguranca_da_informacao\\IN_GSI_PR_8_2025_nuvem_classificada_DOU_certificado.pdf",
+      "url_origem": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=515&pagina=1&data=07/10/2025&captchafield=firstAccess",
+      "status": "baixado",
+      "bytes": 458105,
+      "sha256": "304c05a8958b7e5beeffd68790285232c1cb68be5e3d792c4f45d3f1a083a1b2",
+      "content_type": "application/pdf",
+      "url_final": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?jornal=515&pagina=1&data=07/10/2025&captchafield=firstAccess"
+    },
+    {
+      "titulo": "IN GSI/PR nº 3/2021 — processos de gestão de segurança da informação",
+      "arquivo": "03_seguranca_da_informacao\\IN_GSI_PR_3_2021_consolidada.pdf",
+      "url_origem": "https://www.gov.br/gsi/pt-br/seguranca-da-informacao-e-cibernetica/legislacao/copy_of_IN03_consolidada.pdf",
+      "status": "baixado_anteriormente",
+      "bytes": 528809,
+      "sha256": "c7d54c26c5c70edc43f27b6e4c67b6ffa69dbf94bb3d7d67ba01a991d9727245"
+    },
+    {
+      "titulo": "Portal oficial com leis, decretos, INs e normas complementares do GSI",
+      "arquivo": "03_seguranca_da_informacao\\Portal_GSI_legislacao.html",
+      "url_origem": "https://www.gov.br/gsi/pt-br/seguranca-da-informacao-e-cibernetica/legislacao",
+      "status": "baixado_anteriormente",
+      "bytes": 146317,
+      "sha256": "62f1b07c37f0d0be2f9f4678c4b5d08d0c51ac81f82f58215fff78d8c2a7fd94"
+    },
+    {
+      "titulo": "Portaria SGD/MGI nº 5.395/2026 — revisão das recomendações da ENGD 2024–2027",
+      "arquivo": "04_governo_digital\\Portaria_SGD_MGI_5395_2026_ENGD_revisao.pdf",
+      "url_origem": "https://www.gov.br/governodigital/pt-br/estrategias-e-governanca-digital/rede-nacional-de-governo-digital/engd_portaria_sgd_mgi_nro_5395_01_julho_2026.pdf",
+      "status": "baixado_anteriormente",
+      "bytes": 650259,
+      "sha256": "fef4d164e129b2d4e22de6d821bf4d4c488f7e426aecbfa369fe84030999b8b6"
+    },
+    {
+      "titulo": "Portal oficial da Estratégia Nacional de Governo Digital",
+      "arquivo": "04_governo_digital\\Portal_ENGD.html",
+      "url_origem": "https://www.gov.br/governodigital/pt-br/estrategias-e-governanca-digital/estrategianacional/estrategia-nacional-de-governo-digital",
+      "status": "baixado_anteriormente",
+      "bytes": 170992,
+      "sha256": "5900dfbfbae78776ac0a16a575da687b552a3789a19fcd28181496b747b6273e"
+    },
+    {
+      "titulo": "AGU/MGI — Instrumento de Padronização dos Procedimentos de Contratação de Soluções de TIC",
+      "arquivo": "05_guias_modelos_e_catalogos\\AGU_IPP_Contratacao_Solucoes_TIC.pdf",
+      "url_origem": "https://www.gov.br/agu/pt-br/composicao/cgu/cgu/guias/instrumento_de_padronizacao_agu_tic_digital.pdf",
+      "status": "baixado_anteriormente",
+      "bytes": 19259901,
+      "sha256": "1eb45952f53444cf4f2e8fdb27f63b1acf7939f51950952d4167d5d51a3e950f"
+    },
+    {
+      "titulo": "Portal oficial de modelos de licitações e contratos da AGU",
+      "arquivo": "05_guias_modelos_e_catalogos\\AGU_Modelos_Licitacoes_Contratos.html",
+      "url_origem": "https://www.gov.br/agu/pt-br/composicao/cgu/cgu/modelos/licitacoesecontratos",
+      "status": "baixado_anteriormente",
+      "bytes": 227201,
+      "sha256": "46f0b629fa8584249d3c24e2856d60ce508c9d0440585dfd0f00d72e7ac08a77"
+    },
+    {
+      "titulo": "Templates oficiais de artefatos e listas de verificação para contratação de TIC",
+      "arquivo": "05_guias_modelos_e_catalogos\\Governo_Digital_Templates_Listas_Verificacao.html",
+      "url_origem": "https://www.gov.br/governodigital/pt-br/contratacoes-de-tic/orientacoes-e-apoio-especializado/templates-de-artefatos-para-contratacao-e-lista-de-verificacao",
+      "status": "baixado_anteriormente",
+      "bytes": 171870,
+      "sha256": "b50d159a1b1e11415ec601ef2883784f5cd4a4e063ec3a835d2506f831b3044f"
+    },
+    {
+      "titulo": "Catálogos de Soluções de TIC com Condições Padronizadas",
+      "arquivo": "05_guias_modelos_e_catalogos\\Governo_Digital_Catalogos_Solucoes_TIC.html",
+      "url_origem": "https://www.gov.br/governodigital/pt-br/contratacoes-de-tic/catalogo-de-solucoes-de-tic",
+      "status": "baixado_anteriormente",
+      "bytes": 211384,
+      "sha256": "40eceb965ae5ec0a175709ea3aef66fb5fb90f3ead06cc1224109cd74101ebfd"
+    },
+    {
+      "titulo": "Guia público ISO sobre seleção e uso da família ISO 9000; não substitui as normas comerciais",
+      "arquivo": "06_referencias_tecnicas_publicas\\ISO_9000_familia_guia_gratuito.pdf",
+      "url_origem": "https://www.iso.org/files/live/sites/isoorg/files/store/en/PUB100208.pdf",
+      "status": "baixado_anteriormente",
+      "bytes": 1040930,
+      "sha256": "94b35f02e9a2cb33da639bf62abace954bddde0a4f4c8e7349445f14dc4f0afe"
+    },
+    {
+      "titulo": "OMG BPMN 2.0 — especificação pública",
+      "arquivo": "06_referencias_tecnicas_publicas\\OMG_BPMN_2_0_especificacao.pdf",
+      "url_origem": "https://www.omg.org/spec/BPMN/2.0/PDF",
+      "status": "baixado_anteriormente",
+      "bytes": 7112341,
+      "sha256": "e62d0aecde8a62d3c90077843e5fa2fd0cdad9a9254998e8ba9accdb86f69a83"
+    }
+  ]
+}
