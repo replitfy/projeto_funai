@@ -251,9 +251,10 @@ A proposta de 07/12 prevê margem de 30% no cronograma para liberação de acess
 | Proposta de 07/12 — Fase 2 | **R$ 18.000** para A1–A7 e apoio à contratação. |
 | Proposta de 07/12 — total | **R$ 66.500**, com viagens custeadas pela contratante fora do valor e validade de 60 dias a partir da emissão. |
 | Reunião de 08/12 | Solicitado novo orçamento global incluindo deslocamento, hospedagem e alimentação das **três viagens**. O valor final ficou pendente. |
-| Levantamento do agente de turismo corporativo de 09/12/2026 às 16:36 | **R$ 18.015** no cenário recomendado para as 3 viagens, com voos LATAM em horário executivo e Ramada em 2 quartos individuais. Cenário econômico calculado: **R$ 15.799**. Valores dinâmicos, sujeitos a disponibilidade; nenhuma reserva ou emissão. |
+| Levantamento do agente de turismo corporativo de 09/12/2026 às 16:36 | Base de **R$ 18.015** para as 3 viagens, sem mala despachada. Roberto escolheu o cenário recomendado **com bagagem despachada**, total de **R$ 19.455**. Cenário econômico de R$ 15.799 mantido apenas como histórico. |
+| **Escolha de orçamento em 09/12** | **R$ 85.955** para o projeto, somando R$ 66.500 da consultoria e R$ 19.455 das viagens com bagagem despachada. Sujeito à reconfirmação das tarifas e à formalização do orçamento. |
 
-**Atenção:** não tratar os R$ 66.500 como preço final nem somar automaticamente os R$ 18.015 sem revisar a proposta e confirmar disponibilidade e condições das cotações. O orçamento deve ser atualizado e enviado quando a gestora financeira solicitar, conforme combinado na reunião.
+**Atenção:** os R$ 66.500 continuam sendo valor de proposta, não de contrato assinado. A referência de trabalho escolhida é **R$ 85.955**, mas o orçamento formal deve ser atualizado e enviado quando a gestora financeira solicitar, conforme combinado na reunião.
 
 ## 9. Viagens e logística
 
@@ -265,7 +266,7 @@ A proposta de 07/12 prevê margem de 30% no cronograma para liberação de acess
 - Em atualização de 09/12, foi definido que Roberto e Gustavo ficarão em **dois quartos individuais**, não em um quarto compartilhado.
 - Duração e agenda de cada visita devem ser definidas no plano de trabalho, com turnos reservados e acessos solicitados antecipadamente.
 
-### Levantamento do agente de turismo corporativo — não aprovado
+### Levantamento do agente de turismo corporativo — cenário escolhido, emissão pendente
 
 | Viagem | Semana sugerida | Janela de referência | Noites |
 | --- | --- | --- | --- |
@@ -276,11 +277,12 @@ A proposta de 07/12 prevê margem de 30% no cronograma para liberação de acess
 - Início geral usado apenas como premissa no documento de viagem: **11/01/2027**.
 - Origem atualizada para **Campinas/SP**, com embarque por **Viracopos (VCP)** e preferência por voos diretos para Brasília.
 - Hospedagem estimada em **2 quartos individuais**, um para Roberto e outro para Gustavo.
-- **Cenário recomendado:** **R$ 18.015**, com passagens LATAM em horário executivo, Ramada em 2 quartos individuais, traslados, mobilidade, alimentação e provisão fixa de taxas/contingência.
-- **Cenário econômico calculado:** **R$ 15.799**, mantendo Ramada na Viagem 1 e usando Brasília Tower Hotel na Viagem 2 e Econotel by Bsb Inn na Viagem 3, com economia de R$ 2.216 em hospedagem.
-- **Bagagem despachada opcional:** adicional aproximado de R$ 480 por viagem ou R$ 1.440 nas três, caso cada viajante despache uma mala de 23 kg em todos os trechos.
-- O levantamento foi realizado pelo agente em **09/12/2026 às 16:36 (BRT)**, com validade estimada de 24 horas e disponibilidade dinâmica; preços e condições precisam ser reconfirmados antes da aprovação.
-- Não há reserva, emissão ou aprovação registrada.
+- **Cenário escolhido por Roberto em 09/12:** **R$ 19.455**, com passagens LATAM em horário executivo, Ramada em 2 quartos individuais, traslados, mobilidade, alimentação, provisão fixa de taxas/contingência e **1 mala despachada de 23 kg por passageiro em todos os trechos**.
+- **Custo total estimado do projeto:** **R$ 85.955**, somando R$ 66.500 da consultoria e R$ 19.455 das viagens.
+- **Alternativa econômica não selecionada:** R$ 15.799, sem bagagem despachada, mantendo Ramada na Viagem 1 e usando Brasília Tower Hotel na Viagem 2 e Econotel by Bsb Inn na Viagem 3.
+- A bagagem incluída representa adicional aproximado de R$ 480 por viagem ou R$ 1.440 nas três; antes da emissão, comparar mala avulsa com família tarifária intermediária para preservar o melhor custo e as regras adequadas.
+- O levantamento foi realizado pelo agente em **09/12/2026 às 16:36 (BRT)**, com validade estimada de 24 horas e disponibilidade dinâmica; preços e condições precisam ser reconfirmados antes da emissão.
+- A escolha do cenário está registrada, mas **não há reserva, emissão ou aprovação contratual final**.
 
 ### Local de trabalho
 
@@ -360,7 +362,7 @@ A coleta oficial está em `normativos/`, com índice em [[normativos/INDICE]] e 
 | **04/12/2026** | José envia e-mail detalhando ETP, MGR, TR e anexos técnicos, com bases normativas. |
 | **07/12/2026** | Proposta N2Code v2: duas fases, 8 semanas, R$ 66.500 e 244 horas para a Fase 2. |
 | **08/12/2026** | Reunião com Thais, José, Marcelino, Roberto e Gustavo: 10 semanas, três visitas, viagens no orçamento, homologação por José/Marcelino, diretrizes de governo digital e preparação de currículos/portfólio. |
-| **09/12/2026** | Consolidação do cérebro e coleta/validação das normas e referências oficiais. |
+| **09/12/2026** | Consolidação do cérebro e das normas; cotação das viagens e escolha do cenário recomendado com bagagem despachada, totalizando R$ 19.455 em viagens e R$ 85.955 para o projeto. |
 
 ## 14. Ações pendentes
 
@@ -404,7 +406,39 @@ A coleta oficial está em `normativos/`, com índice em [[normativos/INDICE]] e 
 | `README.md` | Identificação pública e descrição resumida do repositório. |
 | `normativos/` | Leis, atos normativos, guias e referências oficiais pesquisados nesta consolidação. |
 
+## 16. Regra financeira da sociedade
+
+A regra será aplicada **sobre o valor bruto de cada parcela efetivamente recebida**:
+
+| Destinação | Percentual do bruto | Controle |
+| --- | ---: | --- |
+| Provisão para tributos | **10%** | Manter em conta separada para as obrigações fiscais. |
+| Uso de IA por Roberto Oliveira | **5%** | Destinar a gastos com tokens e ferramentas de IA, com controle de consumo e comprovantes. |
+| CAPPEI | **42,5%** | Metade dos 85% restantes. |
+| N2Code | **42,5%** | Metade dos 85% restantes. |
+
+```text
+Líquido para divisão = bruto − 10% de tributos − 5% de IA
+CAPPEI = líquido ÷ 2
+N2Code = líquido ÷ 2
+```
+
+### Referência para o projeto de R$ 85.955,00
+
+- Tributos: **R$ 8.595,50**;
+- Reserva de IA para Roberto: **R$ 4.297,75**;
+- Líquido para divisão: **R$ 73.061,75**;
+- CAPPEI e N2Code: **R$ 36.530,875 cada uma antes do arredondamento**.
+
+A diferença de meio centavo deverá ser ajustada em cada recebimento, com compensação na parcela seguinte ou na conciliação final. A divisão definitiva será calculada por parcela recebida. A provisão de 10% não substitui a apuração tributária efetiva, que deverá ser confirmada com a contabilidade.
+
+**Área administrativa:** [[../Administração/README|Administração do Projeto Funai]]  
+**Regra completa:** [[../Administração/financeiro/regra_financeira_sociedade|Regra financeira da sociedade]]  
+**Controle operacional:** [controle_de_parcelas.csv](../Administração/financeiro/controle_de_parcelas.csv)
+
 ## Notas relacionadas
 
 - [[README]]
 - [[normativos/INDICE|Índice de leis, normas e referências]]
+- [[../Administração/README|Administração do Projeto Funai]]
+- [[../Administração/financeiro/regra_financeira_sociedade|Regra financeira da sociedade]]
