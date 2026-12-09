@@ -251,9 +251,9 @@ A proposta de 07/12 prevê margem de 30% no cronograma para liberação de acess
 | Proposta de 07/12 — Fase 2 | **R$ 18.000** para A1–A7 e apoio à contratação. |
 | Proposta de 07/12 — total | **R$ 66.500**, com viagens custeadas pela contratante fora do valor e validade de 60 dias a partir da emissão. |
 | Reunião de 08/12 | Solicitado novo orçamento global incluindo deslocamento, hospedagem e alimentação das **três viagens**. O valor final ficou pendente. |
-| Planejamento de viagens | Estimativa de **R$ 21.239** para 3 viagens, 2 pessoas, 4 noites por viagem, incluindo contingência. É cotação de referência, não valor aprovado. |
+| Levantamento do agente de turismo corporativo de 09/12/2026 às 16:36 | **R$ 18.015** no cenário recomendado para as 3 viagens, com voos LATAM em horário executivo e Ramada em 2 quartos individuais. Cenário econômico calculado: **R$ 15.799**. Valores dinâmicos, sujeitos a disponibilidade; nenhuma reserva ou emissão. |
 
-**Atenção:** não tratar os R$ 66.500 como preço final nem somar automaticamente os R$ 21.239 sem revisar a proposta. O orçamento deve ser atualizado e enviado quando a gestora financeira solicitar, conforme combinado na reunião.
+**Atenção:** não tratar os R$ 66.500 como preço final nem somar automaticamente os R$ 18.015 sem revisar a proposta e confirmar disponibilidade e condições das cotações. O orçamento deve ser atualizado e enviado quando a gestora financeira solicitar, conforme combinado na reunião.
 
 ## 9. Viagens e logística
 
@@ -261,10 +261,11 @@ A proposta de 07/12 prevê margem de 30% no cronograma para liberação de acess
 
 - Três encontros presenciais em Brasília: início, meio e fim.
 - Incluir passagens, hospedagem, alimentação e demais deslocamentos no orçamento global da N2Code, pois a Funai relatou lentidão para emitir passagens e diárias internamente.
-- Dois viajantes por encontro; o terceiro integrante da equipe permanece remoto.
+- Dois viajantes por encontro: **Roberto Oliveira e Gustavo Pires**; o terceiro integrante da equipe permanece remoto.
+- Em atualização de 09/12, foi definido que Roberto e Gustavo ficarão em **dois quartos individuais**, não em um quarto compartilhado.
 - Duração e agenda de cada visita devem ser definidas no plano de trabalho, com turnos reservados e acessos solicitados antecipadamente.
 
-### Cotação de referência — não aprovada
+### Levantamento do agente de turismo corporativo — não aprovado
 
 | Viagem | Semana sugerida | Janela de referência | Noites |
 | --- | --- | --- | --- |
@@ -273,8 +274,12 @@ A proposta de 07/12 prevê margem de 30% no cronograma para liberação de acess
 | 3 | Semana 10 | 15/03/2027 a 19/03/2027 | 4 |
 
 - Início geral usado apenas como premissa no documento de viagem: **11/01/2027**.
-- Origem principal cotada: São Carlos, com embarque por **Ribeirão Preto (RAO)**.
-- Estimativa consolidada: **R$ 21.239**, com passagens, hospedagem, mobilidade, alimentação, traslado terrestre e contingência.
+- Origem atualizada para **Campinas/SP**, com embarque por **Viracopos (VCP)** e preferência por voos diretos para Brasília.
+- Hospedagem estimada em **2 quartos individuais**, um para Roberto e outro para Gustavo.
+- **Cenário recomendado:** **R$ 18.015**, com passagens LATAM em horário executivo, Ramada em 2 quartos individuais, traslados, mobilidade, alimentação e provisão fixa de taxas/contingência.
+- **Cenário econômico calculado:** **R$ 15.799**, mantendo Ramada na Viagem 1 e usando Brasília Tower Hotel na Viagem 2 e Econotel by Bsb Inn na Viagem 3, com economia de R$ 2.216 em hospedagem.
+- **Bagagem despachada opcional:** adicional aproximado de R$ 480 por viagem ou R$ 1.440 nas três, caso cada viajante despache uma mala de 23 kg em todos os trechos.
+- O levantamento foi realizado pelo agente em **09/12/2026 às 16:36 (BRT)**, com validade estimada de 24 horas e disponibilidade dinâmica; preços e condições precisam ser reconfirmados antes da aprovação.
 - Não há reserva, emissão ou aprovação registrada.
 
 ### Local de trabalho
@@ -393,7 +398,7 @@ A coleta oficial está em `normativos/`, com índice em [[normativos/INDICE]] e 
 | `../Proposta_N2Code_CMR_Funai (1).pdf` | Proposta inicial de novembro: diagnóstico, cinco frentes, R$ 48.500 e 5 semanas. |
 | `../2026-12-07_proposta-n2code-cmr-funai_v2.pdf` | Duas fases, A1–A7 detalhados, esforço, critérios de aceite e R$ 66.500. |
 | `../Funai Meeting - 2026_12_08 15_59 GMT-03_00 - Anotações do Gemini.md` | Resumo, decisões e transcrição integral da reunião de 08/12. |
-| `../Planejamento e Cotação de Viagens - Projeto Brasília (10 Semanas).md` | Premissas, janelas e cotação das três viagens. |
+| `../Planejamento e Cotação de Viagens - Projeto Brasília (10 Semanas).md` | Cotação do agente de turismo corporativo para Campinas/VCP, voos, hotéis em quartos individuais, mobilidade, alimentação e cenários recomendado e econômico das três viagens. |
 | `../caminho_funai_projeto.jpeg` e `../fa7dbe8b-aaa8-49c3-80f2-6570f80bcc33.webp` | Versões visuais da jornada de consultoria, fases, marcos e artefatos A1–A7. |
 | `../PROPOSTA.jpeg` | Ata visual do alinhamento preliminar de 27/10. |
 | `README.md` | Identificação pública e descrição resumida do repositório. |
