@@ -478,7 +478,7 @@ CLIENTES/FUNAI/  (raiz do repositório Git)
 - Materiais de apoio (conversas, imagens, cópias) ficam em `referências/`.
 - Assuntos financeiros, fiscais e contratuais ficam em `Administração/`. **Atenção:** desde 10/12/2026 o repositório é público e também versiona essa pasta, por decisão expressa do Roberto; contratos, notas fiscais e comprovantes só entram depois de conferidos.
 - O cérebro do projeto, as normas e o histórico versionado ficam na raiz do repositório.
-- Novos documentos não devem ser gravados em `CLIENTES/N2CODE/FUNAI`, que permanece apenas como registro histórico.
+- Novos documentos não devem ser gravados em `CLIENTES/N2CODE/FUNAI`, que em 10/12/2026 ficou apenas com um `README.md` de atalho, depois da conferência e da remoção dos originais.
 - A configuração local do Obsidian (`.obsidian/`) fica no `.gitignore` e não é versionada.
 
 ## Notas relacionadas

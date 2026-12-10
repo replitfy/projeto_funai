@@ -55,7 +55,7 @@ Ligada a: [[Funai (CMR)]] · [[N2Code]]
 - Nomes de arquivos seguem `AAAA-MM-DD_descricao_versao.ext` quando o documento é datado.
 - Documento novo entra na subpasta da categoria; material de apoio vai para `referências/`.
 - Nada de CPF, dados bancários ou informação sensível no nome dos arquivos.
-- Novos documentos não devem ser gravados em `CLIENTES/N2CODE/FUNAI`, que ficou apenas como registro histórico.
+- Novos documentos não devem ser gravados em `CLIENTES/N2CODE/FUNAI`, que em 10/12/2026 ficou apenas com um `README.md` de atalho.
 
 ## Notas relacionadas
 
