@@ -1,0 +1,11 @@
+# Configuração local do Obsidian
+.obsidian/
+
+# Arquivos temporários do Windows e do Office
+Thumbs.db
+desktop.ini
+~$*
+
+# Arquivos temporários de edição
+*.tmp
+*.swp

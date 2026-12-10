@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Proposta N2Code: diagnóstico e artefatos para a integração do CMR da Funai</title>
+<style>
+  @page { size: A4; margin: 12mm 13mm; }
+  body { font-family: "Segoe UI", Arial, sans-serif; color: #1d2330; font-size: 9pt; line-height: 1.35; margin: 0; }
+  h1 { font-size: 13.5pt; margin: 0 0 2pt; color: #0d2a4d; }
+  h2 { font-size: 10.5pt; color: #0d2a4d; border-bottom: 1px solid #c9d3e0; padding-bottom: 1pt; margin: 9pt 0 4pt; }
+  .meta { color: #5a6474; font-size: 8.5pt; margin-bottom: 6pt; }
+  p { margin: 2pt 0 4pt; }
+  table { width: 100%; border-collapse: collapse; margin: 3pt 0 5pt; font-size: 8.5pt; page-break-inside: avoid; }
+  th, td { border: 1px solid #c9d3e0; padding: 2.5pt 4pt; text-align: left; vertical-align: top; }
+  th { background: #eaf0f7; }
+  td.num, th.num { text-align: right; white-space: nowrap; }
+  tr.total td { font-weight: bold; background: #f4f7fb; }
+  ul { padding-left: 14pt; margin: 2pt 0 4pt; }
+  li { margin-bottom: 1.5pt; }
+  .pendente { color: #8a5a00; font-style: italic; }
+  .pagina2 { page-break-before: always; }
+  .footer { margin-top: 6pt; font-size: 7.5pt; color: #5a6474; }
+</style>
+</head>
+<body>
+
+<h1>Proposta de consultoria: diagnóstico e artefatos para a integração do CMR da Funai</h1>
+<div class="meta">Funai (CMR) · N2Code · Dezembro de 2026</div>
+
+<h2>1. Objetivo</h2>
+<ul>
+  <li><strong>Fase 1, diagnóstico:</strong> levantar infraestrutura, ferramentas e fluxos de informação do CMR, avaliar o compliance e identificar as lacunas para a integração ao ambiente institucional.</li>
+  <li><strong>Fase 2, artefatos para a contratação:</strong> produzir a documentação de planejamento exigida para a futura contratação da integração, conforme a Lei nº 14.133/2021 e a IN SGD/ME nº 94/2022. Os artefatos aproveitam os entregáveis da Fase 1.</li>
+</ul>
+
+<h2>2. Fase 1: diagnóstico do CMR (5 semanas)</h2>
+<table>
+  <tr><th>Frente</th><th>Entregáveis</th></tr>
+  <tr><td>01. Imersão presencial e levantamento de campo</td><td>Atas de oitivas; matriz de stakeholders e custódia de dados; relatório de inspeção física e lógica</td></tr>
+  <tr><td>02. Inventário tecnológico e catálogo de ativos</td><td>Catálogo de ferramentas e aplicações; matriz de dependências e fluxo de credenciais</td></tr>
+  <tr><td>03. Modelagem de processos (BPMN 2.0) das seis macroetapas</td><td>Caderno de processos As-Is; descritivo operacional por etapa e papel</td></tr>
+  <tr><td>04. Arquitetura As-Is e To-Be</td><td>Blueprint atual e blueprint alvo, integrado ao ambiente institucional</td></tr>
+  <tr><td>05. Parecer de compliance, riscos e matriz de gaps</td><td>Parecer de conformidade e segurança (PostGIS, nuvem e DLP, GeoServer); matriz de gaps; plano de ação de curto, médio e longo prazo</td></tr>
+</table>
+<table>
+  <tr><th>Semana</th><th>Formato</th><th>Atividades</th></tr>
+  <tr><td>1</td><td>Presencial, Brasília</td><td>Kick-off; inspeção do rack, switches e LDAP/AD; oitivas; evidências de PostGIS e GeoServer</td></tr>
+  <tr><td>2</td><td>Remoto</td><td>Inventário, licenças e custódia; fluxo de dados das seis etapas; BPMN preliminar</td></tr>
+  <tr><td>3</td><td>Remoto</td><td>Validação dos BPMN; arquitetura As-Is; permissões no PostGIS e tráfego externo</td></tr>
+  <tr><td>4</td><td>Remoto</td><td>Arquitetura To-Be; cruzamento As-Is e To-Be; matriz de gaps; parecer preliminar</td></tr>
+  <tr><td>5</td><td>Remoto</td><td>Parecer final, riscos e recomendações; roadmap de transição; apresentação executiva</td></tr>
+</table>
+<p>O cronograma inclui margem de segurança de 30% para liberação de acessos e articulação entre setores.</p>
+
+<h2>3. Fase 2: artefatos para a contratação da integração (3 semanas)</h2>
+<table>
+  <tr><th>#</th><th>Artefato</th><th>Conteúdo</th></tr>
+  <tr><td>A1</td><td>Estudo Técnico Preliminar (ETP)</td><td>Necessidades, alternativas de mercado, justificativa para não parcelar o objeto e estimativa de valor</td></tr>
+  <tr><td>A2</td><td>Mapa de Gerenciamento de Riscos (MGR)</td><td>Riscos de migração de rack e sistemas, plano de resposta e rotina de atualização durante a licitação</td></tr>
+  <tr><td>A3</td><td>Termo de Referência (TR)</td><td>Escopo, métricas e SLA, critérios de aceite, LGPD e segurança, governança de IA, sustentabilidade e descarte</td></tr>
+  <tr><td>A4</td><td>Caderno de inventário e matriz de gap</td><td>Ativos físicos, licenças, sistemas, bancos e integrações; plano de remediação das lacunas</td></tr>
+  <tr><td>A5</td><td>Plano de migração e cutover</td><td>Janelas de indisponibilidade, sequência por criticidade, rollback, homologação e critérios de aceite</td></tr>
+  <tr><td>A6</td><td>Matriz de responsabilidades (RACI) e segurança</td><td>Atribuições da Funai e da contratada; controles de proteção de ativos e dados</td></tr>
+  <tr><td>A7</td><td>Termos de governança, sigilo e execução</td><td>Minutas de sigilo e de demandas pontuais de migração, para revisão jurídica da Funai</td></tr>
+</table>
+<p>Inclui apoio a esclarecimentos e impugnações até a homologação. Visita opcional a Brasília para validar o ETP e o TR.</p>
+
+<h2>4. Equipe e investimento</h2>
+<p>Equipe: 2 consultores sêniores e 1 analista.</p>
+<table>
+  <tr><th>Fase</th><th class="num">Valor</th></tr>
+  <tr><td>Fase 1: diagnóstico (5 semanas)</td><td class="num">R$ 48.500,00</td></tr>
+  <tr><td>Fase 2: artefatos para a contratação, com apoio à licitação (3 semanas)</td><td class="num">R$ 18.000,00</td></tr>
+  <tr class="total"><td>Total das duas fases</td><td class="num">R$ 66.500,00</td></tr>
+</table>
+<p><strong>Pagamento:</strong> 20% na entrega do plano de trabalho da Fase 1. As demais parcelas vinculam-se à aceitação das entregas: <span class="pendente">parcelas a definir</span>.</p>
+<p>Viagens, hospedagem e alimentação da semana presencial e de visitas são custeadas pela contratante, fora do valor.</p>
+
+<h2>5. Fora do escopo, premissas e condições</h2>
+<ul>
+  <li><strong>Fora do escopo:</strong> processamento das imagens de satélite; operação ou manutenção do CMR; execução da migração (contratação própria); revisão jurídica das minutas por advogado (contratada à parte).</li>
+  <li><strong>Premissas:</strong> a Funai e a empresa que opera o CMR liberam os acessos nas datas do cronograma; a Funai indica interlocutor com poder de decisão; a metodologia segue BPMN 2.0, C4 Model, TOGAF e as ISO/IEC 27001 e 27002; os artefatos seguem as normas vigentes na entrega, incluindo a IN SGD/ME nº 94/2022 e a Portaria SGD/MGI nº 5.921/2026.</li>
+  <li><strong>Validade desta proposta:</strong> 60 dias a partir da emissão.</li>
+</ul>
+
+<div class="footer">N2Code · São Paulo / São Carlos · Proposta comercial para a Funai (CMR). Preços e prazos sujeitos à confirmação na assinatura.</div>
+
+<div class="pagina2">
+<h1>Anexo I: detalhamento dos artefatos da Fase 2</h1>
+<div class="meta">Descreve, para cada artefato, o objetivo, o conteúdo mínimo, os insumos que dependem da Funai, o critério de aceite, a base normativa indicada pela Funai e o esforço estimado.</div>
+
+<h2>A1. Estudo Técnico Preliminar (ETP)</h2>
+<table>
+  <tr><td style="width:22%"><strong>Objetivo</strong></td><td>Descrever a necessidade da Funai, avaliar as alternativas de mercado e justificar a contratação da integração do CMR como objeto único, ou o parcelamento, se for o caso.</td></tr>
+  <tr><td><strong>Conteúdo mínimo</strong></td><td>Descrição da necessidade a partir dos blueprints As-Is e To-Be e do parecer de compliance; levantamento de soluções de mercado; justificativa para não dividir o objeto; estimativa de valor com base no inventário e nos custos de referência vigentes; avaliação de riscos preliminares (ligação com o A2).</td></tr>
+  <tr><td><strong>Insumos da Funai</strong></td><td>Validação das necessidades institucionais; acesso aos registros de custos de referência e de contratos anteriores, se existirem.</td></tr>
+  <tr><td><strong>Critério de aceite</strong></td><td>Documento revisado pela Funai, com as seções exigidas pela Lei 14.133/2021 e pela IN SGD/ME 94/2022, e com a estimativa de valor rastreável ao inventário.</td></tr>
+  <tr><td><strong>Base normativa indicada</strong></td><td>Lei 14.133/2021, art. 18, I e §1º; IN SEGES/ME 58/2022; IN SGD/ME 94/2022, art. 9º, II, e art. 11; Portaria SGD/MGI 5.950/2023, se houver computação em nuvem.</td></tr>
+  <tr><td><strong>Esforço estimado</strong></td><td>40 horas.</td></tr>
+</table>
+
+<h2>A2. Mapa de Gerenciamento de Riscos (MGR), anexo ao ETP</h2>
+<table>
+  <tr><td style="width:22%"><strong>Objetivo</strong></td><td>Identificar, avaliar e tratar os riscos da migração do rack e dos sistemas, com plano de resposta para cada um.</td></tr>
+  <tr><td><strong>Conteúdo mínimo</strong></td><td>Riscos de indisponibilidade, perda ou corrupção de dados, incompatibilidade de versões e dependências, falhas de energia, refrigeração e conectividade, e atrasos de transição; probabilidade, impacto, responsável e plano de resposta de cada risco; previsão de atualização durante a licitação.</td></tr>
+  <tr><td><strong>Insumos da Funai</strong></td><td>Acesso ao ambiente para confirmar riscos físicos e de rede; registro de incidentes anteriores, se houver.</td></tr>
+  <tr><td><strong>Critério de aceite</strong></td><td>Mapa aprovado pela Funai, com cada risco associado a um responsável e a uma ação de tratamento.</td></tr>
+  <tr><td><strong>Base normativa indicada</strong></td><td>Lei 14.133/2021, art. 18, X; IN SGD/ME 94/2022, art. 9º, III, e art. 38.</td></tr>
+  <tr><td><strong>Esforço estimado</strong></td><td>18 horas (24 horas, com 6 horas aproveitadas da matriz de riscos da Fase 1).</td></tr>
+</table>
+
+<h2>A3. Termo de Referência (TR)</h2>
+<table>
+  <tr><td style="width:22%"><strong>Objetivo</strong></td><td>Definir o escopo executável da integração, com critérios objetivos para a licitação e para a fiscalização do contrato.</td></tr>
+  <tr><td><strong>Conteúdo mínimo</strong></td><td>Escopo por entrega e calendário; métricas e níveis de serviço (SLA); critérios de aceite; obrigações de segurança da informação e de LGPD; regras expressas de governança para uso de IA na operação, com autorização nos termos da Portaria SGD/MGI 5.921/2026; critérios de sustentabilidade, descarte e eficiência energética; cronograma de pagamentos vinculado às entregas.</td></tr>
+  <tr><td><strong>Insumos da Funai</strong></td><td>Política de governança de IA da Funai, se existir; diretrizes internas de segurança; modelo de TR adotado pelo órgão.</td></tr>
+  <tr><td><strong>Critério de aceite</strong></td><td>TR revisado pela Funai e pela assessoria jurídica, com todos os campos obrigatórios do modelo vigente preenchidos.</td></tr>
+  <tr><td><strong>Base normativa indicada</strong></td><td>Lei 14.133/2021, art. 6º, XXIII, e art. 18, II; IN SEGES/ME 81/2022; IN SGD/ME 94/2022, art. 9º, IV, e arts. 12 a 24; LGPD (Lei 13.709/2018); IN GSI/PR 1/2020 e normas complementares; Portaria SGD/MGI 1.070/2023, com alterações da Portaria SGD/MGI 5.921/2026.</td></tr>
+  <tr><td><strong>Esforço estimado</strong></td><td>50 horas (60 horas, com 10 horas aproveitadas da Fase 1).</td></tr>
+</table>
+
+<h2>A4. Caderno de inventário e matriz de gap (detalhado)</h2>
+<table>
+  <tr><td style="width:22%"><strong>Objetivo</strong></td><td>Detalhar os ativos e as lacunas a serem tratadas antes ou durante a migração, para que o objeto licitado esteja bem definido.</td></tr>
+  <tr><td><strong>Conteúdo mínimo</strong></td><td>Inventário de ativos físicos, licenciamento, sistemas, bancos de dados e integrações; matriz de gaps com plano de remediação por lacuna, com a indicação de quais itens são pré-requisitos da migração.</td></tr>
+  <tr><td><strong>Insumos da Funai</strong></td><td>Listas de licenças e de contratos de software; acesso ao inventário de ativos.</td></tr>
+  <tr><td><strong>Critério de aceite</strong></td><td>Caderno aprovado pela Funai, com cada ativo e cada lacuna identificados e com responsável definido.</td></tr>
+  <tr><td><strong>Base normativa indicada</strong></td><td>Lei 14.133/2021, art. 6º, XXIII, alíneas "a" e "c", e art. 40, §1º; IN SGD/ME 94/2022, art. 14, I e II, e art. 16.</td></tr>
+  <tr><td><strong>Esforço estimado</strong></td><td>16 horas (32 horas, com 16 horas aproveitadas da Fase 1).</td></tr>
+</table>
+
+<h2>A5. Plano de migração e cutover</h2>
+<table>
+  <tr><td style="width:22%"><strong>Objetivo</strong></td><td>Estabelecer como a migração será feita, em que janelas e com que critérios de aceite, para reduzir o risco de indisponibilidade.</td></tr>
+  <tr><td><strong>Conteúdo mínimo</strong></td><td>Janelas de indisponibilidade; sequência de migração por criticidade dos sistemas; procedimentos de rollback; plano de homologação; critérios de aceite de cada entrega; plano de comunicação com os usuários.</td></tr>
+  <tr><td><strong>Insumos da Funai</strong></td><td>Calendário de operação do CMR; lista de usuários e pontos de contato; aprovação das janelas de indisponibilidade.</td></tr>
+  <tr><td><strong>Critério de aceite</strong></td><td>Plano aprovado pela Funai e validado em ao menos um ensaio de rollback.</td></tr>
+  <tr><td><strong>Base normativa indicada</strong></td><td>IN SGD/ME 94/2022, art. 18, II e III.</td></tr>
+  <tr><td><strong>Esforço estimado</strong></td><td>40 horas.</td></tr>
+</table>
+
+<h2>A6. Matriz de responsabilidades (RACI) e segurança</h2>
+<table>
+  <tr><td style="width:22%"><strong>Objetivo</strong></td><td>Deixar claro quem faz o quê na migração e quais controles protegem os ativos e os dados.</td></tr>
+  <tr><td><strong>Conteúdo mínimo</strong></td><td>Atribuições da Funai (rede institucional, firewall, acessos, aprovação de mudanças) e da contratada (transporte seguro, desmontagem, migração lógica e física, reconfiguração e testes); controles de proteção de ativos e dados.</td></tr>
+  <tr><td><strong>Insumos da Funai</strong></td><td>Confirmação das atribuições institucionais e da política de acessos.</td></tr>
+  <tr><td><strong>Critério de aceite</strong></td><td>Matriz aprovada pela Funai, sem atividade sem responsável definido.</td></tr>
+  <tr><td><strong>Base normativa indicada</strong></td><td>IN SGD/ME 94/2022, art. 15 e art. 18, I; Decreto 9.637/2018 (Política Nacional de Segurança da Informação); IN GSI/PR 5/2021.</td></tr>
+  <tr><td><strong>Esforço estimado</strong></td><td>12 horas (16 horas, com 4 horas aproveitadas da Fase 1).</td></tr>
+</table>
+
+<h2>A7. Termos de governança, sigilo e execução</h2>
+<table>
+  <tr><td style="width:22%"><strong>Objetivo</strong></td><td>Preparar as minutas que protegem as informações e organizam as demandas pontuais de migração durante o contrato.</td></tr>
+  <tr><td><strong>Conteúdo mínimo</strong></td><td>Minuta de termo de sigilo; minuta de termo de governança; minuta de termo de execução para demandas pontuais de migração.</td></tr>
+  <tr><td><strong>Insumos da Funai</strong></td><td>Revisão jurídica da Funai; modelos institucionais, se houver.</td></tr>
+  <tr><td><strong>Critério de aceite</strong></td><td>Minutas revisadas pela assessoria jurídica da Funai. A revisão em si fica fora desta proposta.</td></tr>
+  <tr><td><strong>Base normativa indicada</strong></td><td>IN SGD/ME 94/2022, art. 18, V, alíneas "a" e "b", e art. 32.</td></tr>
+  <tr><td><strong>Esforço estimado</strong></td><td>16 horas.</td></tr>
+</table>
+
+<h2>Esforço total da Fase 2</h2>
+<p>Artefatos A1 a A7: 192 horas. Apoio a esclarecimentos e impugnações: 20 horas. Coordenação e revisão: 32 horas. <strong>Total: 244 horas.</strong></p>
+<p class="footer">As referências normativas são as indicadas pela Funai na solicitação e serão conferidas na versão vigente no momento da entrega.</p>
+</div>
+
+</body>
+</html>
