@@ -363,6 +363,7 @@ A coleta oficial está em `normativos/`, com índice em [[normativos/INDICE]] e 
 | **07/12/2026** | Proposta N2Code v2: duas fases, 8 semanas, R$ 66.500 e 244 horas para a Fase 2. |
 | **08/12/2026** | Reunião com Thais, José, Marcelino, Roberto e Gustavo: 10 semanas, três visitas, viagens no orçamento, homologação por José/Marcelino, diretrizes de governo digital e preparação de currículos/portfólio. |
 | **09/12/2026** | Consolidação do cérebro e das normas; cotação das viagens e escolha do cenário recomendado com bagagem despachada, totalizando R$ 19.455 em viagens e R$ 85.955 para o projeto. |
+| **10/12/2026** | Conteúdo da pasta `CLIENTES/N2CODE/FUNAI` centralizado em `CLIENTES/FUNAI`, conferido por hash; `CLIENTES/FUNAI` passa a ser o ponto único de guarda do projeto. |
 
 ## 14. Ações pendentes
 
@@ -396,14 +397,22 @@ A coleta oficial está em `normativos/`, com índice em [[normativos/INDICE]] e 
 
 | Arquivo | Conteúdo aproveitado |
 | --- | --- |
-| `../José Funai.zip` | Conversa completa de WhatsApp em `chat.md` e `chat.txt`, de 27/10 a 08/12. |
-| `../Gmail - Proposta Técnica de Consultoria Especializada – Diagnóstico e Integração do CMR (Funai).pdf` | E-mail de 04/12 com A1–A7, conteúdo esperado e base normativa. |
-| `../Proposta_N2Code_CMR_Funai (1).pdf` | Proposta inicial de novembro: diagnóstico, cinco frentes, R$ 48.500 e 5 semanas. |
-| `../2026-12-07_proposta-n2code-cmr-funai_v2.pdf` | Duas fases, A1–A7 detalhados, esforço, critérios de aceite e R$ 66.500. |
-| `../Funai Meeting - 2026_12_08 15_59 GMT-03_00 - Anotações do Gemini.md` | Resumo, decisões e transcrição integral da reunião de 08/12. |
-| `../Planejamento e Cotação de Viagens - Projeto Brasília (10 Semanas).md` | Cotação do agente de turismo corporativo para Campinas/VCP, voos, hotéis em quartos individuais, mobilidade, alimentação e cenários recomendado e econômico das três viagens. |
-| `../caminho_funai_projeto.jpeg` e `../fa7dbe8b-aaa8-49c3-80f2-6570f80bcc33.webp` | Versões visuais da jornada de consultoria, fases, marcos e artefatos A1–A7. |
-| `../PROPOSTA.jpeg` | Ata visual do alinhamento preliminar de 27/10. |
+| `../referências/conversas/José Funai.zip` | Conversa completa de WhatsApp em `chat.md` e `chat.txt`, de 27/10 a 08/12. |
+| `../documentos/correspondência/Gmail - Proposta Técnica de Consultoria Especializada – Diagnóstico e Integração do CMR (Funai).pdf` | E-mail de 04/12 com A1–A7, conteúdo esperado e base normativa. |
+| `../referências/duplicados/Proposta_N2Code_CMR_Funai (1).pdf` | Cópia idêntica da proposta inicial de novembro, mantida só para conferência: diagnóstico, cinco frentes, R$ 48.500 e 5 semanas. |
+| `../documentos/propostas/2026-12-07_proposta-n2code-cmr-funai_v2.pdf` | Duas fases, A1–A7 detalhados, esforço, critérios de aceite e R$ 66.500. |
+| `../documentos/reuniões/Funai Meeting - 2026_12_08 15_59 GMT-03_00 - Anotações do Gemini.md` | Resumo, decisões e transcrição integral da reunião de 08/12. |
+| `../viagens/Planejamento e Cotação de Viagens - Projeto Brasília (10 Semanas).md` | Cotação do agente de turismo corporativo para Campinas/VCP, voos, hotéis em quartos individuais, mobilidade, alimentação e cenários recomendado e econômico das três viagens. |
+| `../referências/imagens/caminho_funai_projeto.jpeg` e `../referências/imagens/fa7dbe8b-aaa8-49c3-80f2-6570f80bcc33.webp` | Versões visuais da jornada de consultoria, fases, marcos e artefatos A1–A7. |
+| `../referências/imagens/PROPOSTA.jpeg` | Ata visual do alinhamento preliminar de 27/10. |
+| `../documentos/atas/2026-10-27_ata-alinhamento-funai-cmr_v1.md` e `.docx` | Ata do alinhamento preliminar por WhatsApp (27/10): escopo, dores, modelo de proposta por horas e próximos passos. |
+| `../documentos/atas/2026-11-05_ata-reuniao-funai-cmr_v1.md` | Ata da reunião de 05/11 (Google Meet): contexto do CMR, responsáveis e encaminhamentos. |
+| `../documentos/propostas/2026-11-16_proposta-n2code-cmr-funai_v1.md` e `.pdf` | Resumo e PDF da proposta v1 de 16/11: diagnóstico de infraestrutura, BPMN, arquitetura e compliance. |
+| `../documentos/propostas/2026-12-07_proposta-n2code-artefatos-integracao-cmr_v2.md` e `.pdf` | Proposta complementar v2 sobre os artefatos A1–A7 para a contratação da integração, com alerta de conflito de interesse. |
+| `../documentos/pesquisas/2026-12-07_pesquisa-normativa-artefatos-cmr.md` | Pesquisa normativa e de riscos que embasa a proposta v2; não é parecer jurídico. |
+| `../documentos/propostas/2026-12-07_proposta-n2code-cmr-funai_v2.html` | Fonte HTML da proposta v2. |
+| `../documentos/formulários/FUNAI_Formulario_Mestre_v01.xlsx` | Formulário mestre de levantamento de dados do projeto. |
+| `../currículos/` | Currículo de Roberto (`.md`), currículo de Gustavo (`.md`) e currículo Lattes (`.pdf`). |
 | `README.md` | Identificação pública e descrição resumida do repositório. |
 | `normativos/` | Leis, atos normativos, guias e referências oficiais pesquisados nesta consolidação. |
 
@@ -436,6 +445,38 @@ A diferença de meio centavo deverá ser ajustada em cada recebimento, com compe
 **Área administrativa:** [[../Administração/README|Administração do Projeto Funai]]  
 **Regra completa:** [[../Administração/financeiro/regra_financeira_sociedade|Regra financeira da sociedade]]  
 **Controle operacional:** [controle_de_parcelas.csv](../Administração/financeiro/controle_de_parcelas.csv)
+
+## 17. Organização da pasta do projeto
+
+Em **10/12/2026**, todo o conteúdo que estava em `CLIENTES/N2CODE/FUNAI` foi copiado e conferido por hash SHA-256 em `CLIENTES/FUNAI`, que passou a ser o **único ponto de guarda** dos documentos. No mesmo dia, a pasta foi reorganizada por natureza de documento, mantendo os nomes dos arquivos para não quebrar os wikilinks entre as notas.
+
+```text
+CLIENTES/FUNAI/
+├── INDICE.md               índice da pasta do projeto
+├── Administração/          contratos, notas fiscais, faturas e controle financeiro (uso interno)
+├── projeto_funai/          repositório Git: CEREBRO.md, normativos/, manifestos
+├── documentos/
+│   ├── atas/               atas de 27/10/2026 (.md e .docx) e de 05/11/2026 (.md)
+│   ├── propostas/          propostas v1, v2 e complementar de artefatos (.md, .pdf, .html)
+│   ├── pesquisas/          pesquisa normativa e de riscos da proposta v2
+│   ├── reuniões/           transcrição da reunião de 08/12/2026
+│   ├── correspondência/    e-mail de 04/12/2026 com o detalhamento dos artefatos
+│   └── formulários/        formulário mestre de levantamento de dados
+├── currículos/             currículos de Roberto e Gustavo e Lattes
+├── viagens/                planejamento e cotação das três viagens a Brasília
+└── referências/
+    ├── conversas/          conversa de WhatsApp do projeto (.zip)
+    ├── imagens/            jornada, fases e ata visual
+    └── duplicados/         cópia idêntica da proposta v1, guardada só para conferência
+```
+
+**Regras de guarda:**
+
+- Documentos de trabalho que chegam por e-mail, WhatsApp ou reunião vão para `documentos/`, na subpasta da categoria.
+- Materiais de apoio (conversas, imagens, cópias) ficam em `referências/`.
+- Assuntos financeiros, fiscais e contratuais ficam em `Administração/`, fora do repositório público.
+- O cérebro do projeto, as normas e o histórico versionado ficam em `projeto_funai/`.
+- Novos documentos não devem ser gravados em `CLIENTES/N2CODE/FUNAI`, que permanece apenas como registro histórico.
 
 ## Notas relacionadas
 
