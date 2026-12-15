@@ -5,8 +5,8 @@ Ligada a: [[README]]
 > [!warning] Documento interno
 > Contém informações comerciais, operacionais, contatos e detalhes de infraestrutura. O repositório é público; não publicar este conteúdo sem autorização e revisão de confidencialidade.
 
-**Última consolidação:** 09/12/2026  
-**Situação geral:** contratação da consultoria em fase de planejamento e formalização; não há evidência de contrato assinado ou de início da execução técnica.  
+**Última consolidação:** 15/12/2026  
+**Situação geral:** contratação da consultoria em fase de planejamento e formalização; o TdR foi concluído por José em 14/12/2026, encaminhado às chefias da Funai e já recebido por elas, aguardando retorno. Não há evidência de contrato assinado ou de início da execução técnica.  
 **Referência normativa:** [[normativos/INDICE|Índice de leis, normas e referências]].
 
 ## Fontes e limites desta consolidação
@@ -25,8 +25,8 @@ Foram analisados todos os arquivos atualmente disponíveis na pasta do projeto: 
 
 > **Área de atualização contínua:** sempre que um novo documento for lido, revisar o escopo geral e o escopo detalhado, registrando o que foi acrescentado, corrigido ou validado. Este escopo permanece preliminar até a consolidação do Termo de Referência e do plano de trabalho final.
 
-**Versão atual:** consolidada com todos os documentos locais e com a reunião de 08/12/2026.  
-**Última atualização do escopo:** 09/12/2026.
+**Versão atual:** consolidada com todos os documentos locais, com a reunião de 08/12/2026 e com o retorno de José sobre o TdR em 15/12/2026.  
+**Última atualização do escopo:** 15/12/2026.
 
 ### Escopo geral
 
@@ -364,13 +364,15 @@ A coleta oficial está em `normativos/`, com índice em [[normativos/INDICE]] e 
 | **08/12/2026** | Reunião com Thais, José, Marcelino, Roberto e Gustavo: 10 semanas, três visitas, viagens no orçamento, homologação por José/Marcelino, diretrizes de governo digital e preparação de currículos/portfólio. |
 | **09/12/2026** | Consolidação do cérebro e das normas; cotação das viagens e escolha do cenário recomendado com bagagem despachada, totalizando R$ 19.455 em viagens e R$ 85.955 para o projeto. |
 | **10/12/2026** | Conteúdo da pasta `CLIENTES/N2CODE/FUNAI` centralizado em `CLIENTES/FUNAI`, conferido por hash; `CLIENTES/FUNAI` passa a ser o ponto único de guarda do projeto. |
+| **14/12/2026** | Roberto criou grupo no WhatsApp com a equipe para alinhar passos e informações e avisou José que o valor já contemplava 3 viagens para 2 pessoas, com 4 noites em Brasília. José informou que finalizaria o TdR naquele dia; perguntado se precisava de algo da equipe, respondeu que não. |
+| **15/12/2026** | José concluiu o TdR na tarde de 14/12, encaminhou às chefias da Funai, que deram recebimento, e avisou que informaria o andamento. O documento segue em análise interna na Funai; ainda não há retorno sobre conteúdo, prazos ou aprovação. |
 
 ## 14. Ações pendentes
 
 ### N2Code/CAPPEI — Roberto e Gustavo
 
 - [ ] Elaborar plano de trabalho de **10 semanas**, com atividades, produtos, critérios de aceite, turnos, recursos e acessos necessários.
-- [ ] Preparar orçamento atualizado com as três viagens e responder quando a gestora financeira solicitar.
+- [ ] Preparar e enviar o orçamento atualizado com as três viagens quando a gestora financeira solicitar; o valor com 3 viagens para 2 pessoas e 4 noites por viagem já foi comunicado a José em 14/12/2026.
 - [x] Enviar a Thais os currículos de Gustavo e Roberto — [versão final](https://docs.google.com/document/d/19lfb4cKjKnAHkQSm69odKC4KYcukWokG_D8aMI-mDDY/edit?usp=sharing) — concluído em 09/12/2026.
 - [ ] Enviar o portfólio da empresa a Thais, conforme solicitação.
 - [ ] Criar guia de homologação com checklists.
@@ -378,7 +380,8 @@ A coleta oficial está em `normativos/`, com índice em [[normativos/INDICE]] e 
 
 ### Funai
 
-- [ ] **José:** concluir/adaptar o TR e compartilhar a pasta de normas e modelos.
+- [x] **José:** concluir o TdR — concluído na tarde de 14/12/2026, encaminhado às chefias da Funai e recebido por elas; aguardar retorno sobre conteúdo, prazos e aprovação.
+- [ ] **José:** compartilhar a pasta de normas e modelos.
 - [ ] **José:** validar se os modelos AGU atendem à contratação.
 - [ ] **Thais:** conduzir aprovações, solicitação de contratação e autorizações de pagamento.
 - [ ] **Marcelino:** enviar/definir logomarcas CGI, CMR, Funai e DPT.
