@@ -5,8 +5,8 @@ Ligada a: [[README]]
 > [!warning] Documento interno
 > Contém informações comerciais, operacionais, contatos e detalhes de infraestrutura. O repositório é público; não publicar este conteúdo sem autorização e revisão de confidencialidade.
 
-**Última consolidação:** 15/12/2026  
-**Situação geral:** contratação da consultoria em fase de planejamento e formalização; o TdR foi concluído por José em 14/12/2026, encaminhado às chefias da Funai e já recebido por elas, aguardando retorno. Não há evidência de contrato assinado ou de início da execução técnica.  
+**Última consolidação:** 18/12/2026  
+**Situação geral:** contratação em pré-contratação. Em 18/12, José informou que ainda não havia retorno das chefias sobre o TdR; nada mais é exigido da N2Code/CAPPEI neste momento. O próximo movimento interno previsto é a diretoria instar o IEB a buscar fornecedores que atendam à demanda do documento. Não há confirmação de contrato, execução ou pagamento de sinal ainda em 2026.  
 **Referência normativa:** [[normativos/INDICE|Índice de leis, normas e referências]].
 
 ## Fontes e limites desta consolidação
@@ -25,8 +25,8 @@ Foram analisados todos os arquivos atualmente disponíveis na pasta do projeto: 
 
 > **Área de atualização contínua:** sempre que um novo documento for lido, revisar o escopo geral e o escopo detalhado, registrando o que foi acrescentado, corrigido ou validado. Este escopo permanece preliminar até a consolidação do Termo de Referência e do plano de trabalho final.
 
-**Versão atual:** consolidada com todos os documentos locais, com a reunião de 08/12/2026 e com o retorno de José sobre o TdR em 15/12/2026.  
-**Última atualização do escopo:** 15/12/2026.
+**Versão atual:** consolidada com todos os documentos locais, a reunião de 08/12/2026 e os retornos de José de 15 e 18/12/2026.  
+**Última atualização do escopo:** 18/12/2026.
 
 ### Escopo geral
 
@@ -227,6 +227,8 @@ A proposta de 07/12 prevê margem de 30% no cronograma para liberação de acess
 
 ### Sequência consolidada a confirmar nos documentos finais
 
+**Atualização de 18/12:** José informou que o próximo movimento interno seria a **diretoria instar o IEB a buscar fornecedores que atendam à demanda delimitada no TdR**. Ele vai verificar se o IEB já está preparado para isso ou se haverá recesso. A sequência abaixo continua sendo o entendimento anterior da reunião e precisa ser compatibilizada com essa atualização.
+
 1. José conclui a adequação do TR às entregas acertadas.
 2. Roberto e Gustavo elaboram o plano de trabalho de dez semanas e fazem o ciclo de ajustes com Thais, José e Marcelino.
 3. José e Marcelino aprovam/homologam os documentos técnicos; Thais e, se exigido, a diretora de Proteção Territorial fazem as aprovações internas.
@@ -366,6 +368,7 @@ A coleta oficial está em `normativos/`, com índice em [[normativos/INDICE]] e 
 | **10/12/2026** | Conteúdo da pasta `CLIENTES/N2CODE/FUNAI` centralizado em `CLIENTES/FUNAI`, conferido por hash; `CLIENTES/FUNAI` passa a ser o ponto único de guarda do projeto. |
 | **14/12/2026** | Roberto criou grupo no WhatsApp com a equipe para alinhar passos e informações e avisou José que o valor já contemplava 3 viagens para 2 pessoas, com 4 noites em Brasília. José informou que finalizaria o TdR naquele dia; perguntado se precisava de algo da equipe, respondeu que não. |
 | **15/12/2026** | José concluiu o TdR na tarde de 14/12, encaminhou às chefias da Funai, que deram recebimento, e avisou que informaria o andamento. O documento segue em análise interna na Funai; ainda não há retorno sobre conteúdo, prazos ou aprovação. |
+| **18/12/2026** | A equipe perguntou se faltava algo do seu lado e sobre contrato, plano inicial e possibilidade de sinal ainda em 2026. José informou que as chefias ainda não haviam retornado, provavelmente por evento institucional na semana, e que a parte da N2Code/CAPPEI estava em ordem. Explicou que a diretoria instaria o IEB a buscar fornecedores que atendam à demanda do TdR e que verificaria a prontidão e o recesso do IEB. Não houve resposta que confirme contratação ou pagamento neste ano. |
 
 ## 14. Ações pendentes
 
@@ -380,7 +383,8 @@ A coleta oficial está em `normativos/`, com índice em [[normativos/INDICE]] e 
 
 ### Funai
 
-- [x] **José:** concluir o TdR — concluído na tarde de 14/12/2026, encaminhado às chefias da Funai e recebido por elas; aguardar retorno sobre conteúdo, prazos e aprovação.
+- [ ] **José:** acompanhar retorno das chefias e verificar se o IEB já está preparado para buscar fornecedores ou se entrará em recesso.
+- [x] **José:** concluir o TdR — concluído na tarde de 14/12/2026, encaminhado às chefias da Funai e recebido por elas; em 18/12 seguia sem retorno de conteúdo, prazos ou aprovação.
 - [ ] **José:** compartilhar a pasta de normas e modelos.
 - [ ] **José:** validar se os modelos AGU atendem à contratação.
 - [ ] **Thais:** conduzir aprovações, solicitação de contratação e autorizações de pagamento.
